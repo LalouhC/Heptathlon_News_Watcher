@@ -6,117 +6,26 @@
     <description>Flux international automatisé (FR/EN/ES) pour Heptaleo.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 06:29:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:12:00 +0000</lastBuildDate>
     <item>
-      <title>[FR] JO 2030. Le CIO fait entrer de nouvelles épreuves mais renonce au combiné nordique pour la prochaine édition - Ouest-France</title>
-      <link>https://news.google.com/rss/articles/CBMilwJBVV95cUxNd1FxcFVtdDFrcFpVQURnZFZiUU56cjdiWmR6ZENGUTZUWFExOVRNQzlVQlhJYlpIYl9WYm1XZG1kWDNLLTh2M2ZkSjM5Vlc5Vl9qa3g2ODFySlhFNlZMTFUxb2tHNDJmUzRYYXVLNFc5Sk43S0dNRE42QzRpREEwd0VKNlhxNEpSX1k1UGNKMmRBQnlGbTM0a3pNUGpqcDdJdTN0VEJpU0gxVzE5dExjckhyQXVzZTl6dnNwZnRxTWhIRW80OVJxWEszSVUtc3NTRlg5ZENiUWRsMGJ3U2g4eHhCUl9nOUhGVXFFcVNjNEFPQ0twWHBabDItejJ4bG13a0taQUdhelBBRjA2LUZtVUdCQmNEV0U?oc=5</link>
-      <description>Publié le : Tue, 07 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwJBVV95cUxNd1FxcFVtdDFrcFpVQURnZFZiUU56cjdiWmR6ZENGUTZUWFExOVRNQzlVQlhJYlpIYl9WYm1XZG1kWDNLLTh2M2ZkSjM5Vlc5Vl9qa3g2ODFySlhFNlZMTFUxb2tHNDJmUzRYYXVLNFc5Sk43S0dNRE42QzRpREEwd0VKNlhxNEpSX1k1UGNKMmRBQnlGbTM0a3pNUGpqcDdJdTN0VEJpU0gxVzE5dExjckhyQXVzZTl6dnNwZnRxTWhIRW80OVJxWEszSVUtc3NTRlg5ZENiUWRsMGJ3U2g4eHhCUl9nOUhGVXFFcVNjNEFPQ0twWHBabDItejJ4bG13a0taQUdhelBBRjA2LUZtVUdCQmNEV0U?oc=5</guid>
-      <pubDate>Tue, 07 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Ambitieux, Thomas Humbey échoue au pied du podium des championnats de France d’épreuves combinées - L'Est Républicain</title>
-      <link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTVlTdzBaOWJocFNJdVN3OXFNV25wMm1fUlMyR0FMX3ZZYXE3RERkNmtKdWN0am0tVlpEcVEzZ2ZDNExIUkRrelF6T2RqY3FLU1NwLWhQVFNxbWx3bE52blNDYl81V180SlVXUGpRYXdVcnl1NnBiYUo0eFJYRTZkUTlVV3JfbmVSVDVVSXpGVE1aMUo3Y2x2YTVqd0hOWnFMX3A2VXFhY2djZ25yYVRKSzJqLXNBbUNoaGZiR2c1UWo4NktvQjNQSGNFa0xIWmE4NlhJVzRDQ2N0NFU?oc=5</link>
-      <description>Publié le : Tue, 07 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTVlTdzBaOWJocFNJdVN3OXFNV25wMm1fUlMyR0FMX3ZZYXE3RERkNmtKdWN0am0tVlpEcVEzZ2ZDNExIUkRrelF6T2RqY3FLU1NwLWhQVFNxbWx3bE52blNDYl81V180SlVXUGpRYXdVcnl1NnBiYUo0eFJYRTZkUTlVV3JfbmVSVDVVSXpGVE1aMUo3Y2x2YTVqd0hOWnFMX3A2VXFhY2djZ25yYVRKSzJqLXNBbUNoaGZiR2c1UWo4NktvQjNQSGNFa0xIWmE4NlhJVzRDQ2N0NFU?oc=5</guid>
-      <pubDate>Tue, 07 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Championnats de France d’épreuves combinées &amp; de nombreuses compétitions ! - athlelana</title>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVdwRHJWVm9uRUJNTnc2WnZUZE50eHMwaFk1LTk2UDktc3ByRjZaMWIxdkliMnJ3b1ZPQUU5Q3JaQzB3bU8zUFkxNTNsbmhSb01EV3M0WktCMlNSSkRIRmZ2MGJMVWtKRE4wQjJzeVZxUUpaUDVGd0hqYjJCQmNtZTJpQzE0a00xR3hxeEtWdVYyRDJmalpncUJ4aFQ3RXBPVURVX2hQYjROU1Bv?oc=5</link>
-      <description>Publié le : Tue, 07 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVdwRHJWVm9uRUJNTnc2WnZUZE50eHMwaFk1LTk2UDktc3ByRjZaMWIxdkliMnJ3b1ZPQUU5Q3JaQzB3bU8zUFkxNTNsbmhSb01EV3M0WktCMlNSSkRIRmZ2MGJMVWtKRE4wQjJzeVZxUUpaUDVGd0hqYjJCQmNtZTJpQzE0a00xR3hxeEtWdVYyRDJmalpncUJ4aFQ3RXBPVURVX2hQYjROU1Bv?oc=5</guid>
-      <pubDate>Tue, 07 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme : des épreuves combinées réussies à Aix - La Provence</title>
-      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmRXbzNSQWY3MWZTdU4yR3ZxWjlpV3h6WlF1ZUtzaFpnT2licS0yMWQtMXRJRzQ5VU9UcDlGdHpBenpFN29TRnU0SGJVcjhTdWw3ckJVS3Z3cXhJSkw4NXZRMWdqc0ZtNHNNb2Y5bXBFc2hYdUdVcWFsS0xTMVM1TER2VjRqRm5EdHlpcW5XMmxzRW80MHp1akhRVlItRVJjV2lYVHpaTTE0dTg?oc=5</link>
-      <description>Publié le : Wed, 08 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmRXbzNSQWY3MWZTdU4yR3ZxWjlpV3h6WlF1ZUtzaFpnT2licS0yMWQtMXRJRzQ5VU9UcDlGdHpBenpFN29TRnU0SGJVcjhTdWw3ckJVS3Z3cXhJSkw4NXZRMWdqc0ZtNHNNb2Y5bXBFc2hYdUdVcWFsS0xTMVM1TER2VjRqRm5EdHlpcW5XMmxzRW80MHp1akhRVlItRVJjV2lYVHpaTTE0dTg?oc=5</guid>
-      <pubDate>Wed, 08 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme. Trois Saint-Lois dans le top 10 français en épreuves combinées - lamanchelibre.fr</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHV0SW9jMkRfQXB5R2RNZHdwOVZYc2NWOWxRcl9xaUd3RGg5SmRXVmxVd1RaUDJiWENiYkNORHJBUnljTmN6YTdVaFFPV2tzaExOT1FvdW5oblVBaXpSMHZyTjRTMm9MelBrQXpMbFFBZVNQenZrc2FUUzlKUVpRbFcxcnlITkczaGJ2V09yUFZ4Zk14elFGVmlsalBta1hRSzNxenJGc0RCUjc2dEg3X2lXOS1kdTByd3U0dw?oc=5</link>
-      <description>Publié le : Thu, 09 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHV0SW9jMkRfQXB5R2RNZHdwOVZYc2NWOWxRcl9xaUd3RGg5SmRXVmxVd1RaUDJiWENiYkNORHJBUnljTmN6YTdVaFFPV2tzaExOT1FvdW5oblVBaXpSMHZyTjRTMm9MelBrQXpMbFFBZVNQenZrc2FUUzlKUVpRbFcxcnlITkczaGJ2V09yUFZ4Zk14elFGVmlsalBta1hRSzNxenJGc0RCUjc2dEg3X2lXOS1kdTByd3U0dw?oc=5</guid>
-      <pubDate>Thu, 09 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Decastar 2026 : le mythique meeting de Talence fête ses 50 ans - Bouger à Bordeaux</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxONGFoSnlXVVJyZWlmV3RIclhmeDdoVjZJTXVrTktSbWU2c1RoYWhkRzFMWGtqQ1ZTZXhsMl9vdHBrbDA4WnlLVlhJeDI1bUpodGdBT0ZnTjFmVU9TU2dBQlBjZ05CTEhjOUg1THpReGgwNXhJSkxtdC1vc2YwOUFRTGRYeEU4WC1XbW9IMnI3SzJhMXphWWVwY1Fzclc2Rkk5aXZPUlp3?oc=5</link>
-      <description>Publié le : Fri, 10 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMipgFBVV95cUxONGFoSnlXVVJyZWlmV3RIclhmeDdoVjZJTXVrTktSbWU2c1RoYWhkRzFMWGtqQ1ZTZXhsMl9vdHBrbDA4WnlLVlhJeDI1bUpodGdBT0ZnTjFmVU9TU2dBQlBjZ05CTEhjOUg1THpReGgwNXhJSkxtdC1vc2YwOUFRTGRYeEU4WC1XbW9IMnI3SzJhMXphWWVwY1Fzclc2Rkk5aXZPUlp3?oc=5</guid>
-      <pubDate>Fri, 10 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Championnats de France d'Epreuves Combinées 2023 - Compiègne (H-F) - Fédération Française d'Athlétisme</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3JyblJ1ZkR2ekY4NU0wZ3NGd1BzbTVOS1VKTV95bnVmVlFsR2NORzIwR3hfcXFpMzJ4cGtfS3ROSm4zN2dISjdDWTJTdFBZOGNfQXB3OGhkZHJMNUNxRk1CODVzTm5OX0tGTjRwNnJDVDNFU3dMbUc0MlU3dVFseVIxMW0wQS1FM3ltM3hSSmlNU25JRjc4eVc5RE8?oc=5</link>
-      <description>Publié le : Sun, 12 Jul 2026 19:40:18 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3JyblJ1ZkR2ekY4NU0wZ3NGd1BzbTVOS1VKTV95bnVmVlFsR2NORzIwR3hfcXFpMzJ4cGtfS3ROSm4zN2dISjdDWTJTdFBZOGNfQXB3OGhkZHJMNUNxRk1CODVzTm5OX0tGTjRwNnJDVDNFU3dMbUc0MlU3dVFseVIxMW0wQS1FM3ltM3hSSmlNU25JRjc4eVc5RE8?oc=5</guid>
-      <pubDate>Sun, 12 Jul 2026 19:40:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme. Bahia Reding monte en puissance au Caen AC : "J'ai envie de dépasser mes limites" - Actu.fr</title>
-      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmN3c1Z5cWJ1ZGpGVGZUVkR0Q0NPX3VXOTZqVTFZLUZGVTByazRZSHVTNURxMmx2SUdVWE56MWp6cUdBSjZET295NU5xUjJMM01IXzlXUFRCZGlqTllkS0FNUXBJNmNkc3YyTXpUaXhnSVExTW5LSkcxNjJaOE8xUXpIVm9ZcFBDMjMxRHdFRlNBeUMtX0htY0s3aDNIMzZOOHdCUThmYklwVjdoQldNbERGdjltMGV1M0tYRGk3SFRtZndsSVc4NldHSWtqUkFtMFprUQ?oc=5</link>
-      <description>Publié le : Wed, 15 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmN3c1Z5cWJ1ZGpGVGZUVkR0Q0NPX3VXOTZqVTFZLUZGVTByazRZSHVTNURxMmx2SUdVWE56MWp6cUdBSjZET295NU5xUjJMM01IXzlXUFRCZGlqTllkS0FNUXBJNmNkc3YyTXpUaXhnSVExTW5LSkcxNjJaOE8xUXpIVm9ZcFBDMjMxRHdFRlNBeUMtX0htY0s3aDNIMzZOOHdCUThmYklwVjdoQldNbERGdjltMGV1M0tYRGk3SFRtZndsSVc4NldHSWtqUkFtMFprUQ?oc=5</guid>
-      <pubDate>Wed, 15 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme — Finales des épreuves combinées U16, hier : Doublé de Quatre-Bornes Pavillon dans le classement par équipes - Le Mauricien</title>
-      <link>https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcENPeHlrOUpQdWFhOEI2Y3lQZXVoNWYyMm1td2VPT0x2cFlYXzFiQ3BuOUNPWk5YaVV5LVpTVk5ZemF3THJGUndSVTJocS1RWUlQeE5NLS0xU01jMEE1ODdaSWFoRWhLU3FhdW9kdWhsOHJkSEt3R1pISnFRSWpJYUFqdjJBSW43cGJBdnIzdC1xbFVBQkxkMHFMbENvWmRlX0lIRkhwU290OC1haHRsOXZQN1JBVXVsdmtJRjR6WDQtZ2M3dXpaQ0N6V1hicVJ4OVZaTUtZUUVySUJ4d1hHSm9RVnZhblNqSlpiMlBRamc?oc=5</link>
-      <description>Publié le : Sun, 19 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcENPeHlrOUpQdWFhOEI2Y3lQZXVoNWYyMm1td2VPT0x2cFlYXzFiQ3BuOUNPWk5YaVV5LVpTVk5ZemF3THJGUndSVTJocS1RWUlQeE5NLS0xU01jMEE1ODdaSWFoRWhLU3FhdW9kdWhsOHJkSEt3R1pISnFRSWpJYUFqdjJBSW43cGJBdnIzdC1xbFVBQkxkMHFMbENvWmRlX0lIRkhwU290OC1haHRsOXZQN1JBVXVsdmtJRjR6WDQtZ2M3dXpaQ0N6V1hicVJ4OVZaTUtZUUVySUJ4d1hHSm9RVnZhblNqSlpiMlBRamc?oc=5</guid>
-      <pubDate>Sun, 19 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[ES] Málaga 2026 prueba a prueba: combinadas y marcha - RFEA</title>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxNcThmNWx4Zl9HamJ4V1A2UFJvQThxS3liRFVtSUFfLXR2dzZiNkU4NnQxUVJPVjdYQzRUMnh1UDRwalQwOVl3NXk2a1c5X0dHTFVBbVVXU0ZpOFVmV1JnRlNkMklBTC1KYXRBTTZFQzJGMlNNM21TWjZ1RzlzaEJaSmdvZW9zUUlXbC1aNV9ydGJwekJLY3FHYnVhQ2ZfYXNkbUJWUk1IaVFMT01B?oc=5</link>
-      <description>Publié le : Wed, 22 Jul 2026 07:00:00 GMT - Source : Google News (ES)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxNcThmNWx4Zl9HamJ4V1A2UFJvQThxS3liRFVtSUFfLXR2dzZiNkU4NnQxUVJPVjdYQzRUMnh1UDRwalQwOVl3NXk2a1c5X0dHTFVBbVVXU0ZpOFVmV1JnRlNkMklBTC1KYXRBTTZFQzJGMlNNM21TWjZ1RzlzaEJaSmdvZW9zUUlXbC1aNV9ydGJwekJLY3FHYnVhQ2ZfYXNkbUJWUk1IaVFMT01B?oc=5</guid>
-      <pubDate>Wed, 22 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme – Championnats de France : l’Yvetotaise Léonie Cambours de retour au premier plan - Paris Normandie</title>
-      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxQYXQ4NmZwajVkZFNLLXl2SUhqOVRUTURaY0d5ZmVGMXZrNEpCeDNaUThLOGUyVGQwZXp6WUpuSGYtdEJjeERQeGd4bmYwQnZyc0tFb3J4eGxybENBYmpNMWNuWkJaU3ZTTXVCS19LUGpEUlhOejh2SjQyRXRuUHBIeFUwT1RjMk9hQTduQ014TUoxcExLcnZPTVBXanVtRFh0R1dNblh1eEI5Tm95RzN1Vzl5LTJyZ0FrNjRyZ1g1MWk2QjhBOGxYUEZELWZfZw?oc=5</link>
-      <description>Publié le : Thu, 23 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMizgFBVV95cUxQYXQ4NmZwajVkZFNLLXl2SUhqOVRUTURaY0d5ZmVGMXZrNEpCeDNaUThLOGUyVGQwZXp6WUpuSGYtdEJjeERQeGd4bmYwQnZyc0tFb3J4eGxybENBYmpNMWNuWkJaU3ZTTXVCS19LUGpEUlhOejh2SjQyRXRuUHBIeFUwT1RjMk9hQTduQ014TUoxcExLcnZPTVBXanVtRFh0R1dNblh1eEI5Tm95RzN1Vzl5LTJyZ0FrNjRyZ1g1MWk2QjhBOGxYUEZELWZfZw?oc=5</guid>
-      <pubDate>Thu, 23 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme. Léonie Cambours regarde vers le haut et se tient prête à viser les étoiles - lecourriercauchois.fr</title>
-      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1NVWWF2bnpGa2NId0stQm9fbmhQN1hhNVo3OUFzNEs5TVV3d3hfY1VGUktMU2dLcmE3SE9IMkhwczRWT2pONFVGMElmRlVRX3N0UWpNcm1uVGlGNW4wV09wWHZoWkFpa25CbVBEV0VnUFlvQlBvV1lyTzY1X281MlhkZWVxc2ZqWlhmR3RUNDlWRHEtVzRYejRyQjRYUS1OVTFIdTBwRmFLLUhSRVRaUHZGZDl5c0VzQTVIQUxLMVRXcVBjMkJRR1RuRHFmaVdQYUE?oc=5</link>
-      <description>Publié le : Fri, 24 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1NVWWF2bnpGa2NId0stQm9fbmhQN1hhNVo3OUFzNEs5TVV3d3hfY1VGUktMU2dLcmE3SE9IMkhwczRWT2pONFVGMElmRlVRX3N0UWpNcm1uVGlGNW4wV09wWHZoWkFpa25CbVBEV0VnUFlvQlBvV1lyTzY1X281MlhkZWVxc2ZqWlhmR3RUNDlWRHEtVzRYejRyQjRYUS1OVTFIdTBwRmFLLUhSRVRaUHZGZDl5c0VzQTVIQUxLMVRXcVBjMkJRR1RuRHFmaVdQYUE?oc=5</guid>
-      <pubDate>Fri, 24 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] "On veut se voir sur la boîte !" Pourquoi la fratrie Bastien, qui rêve de podium aux Championnats de France Elite à Albi, est-elle aussi atypique - ladepeche.fr</title>
-      <link>https://news.google.com/rss/articles/CBMilwJBVV95cUxOY0FyV0JqNGdSOE1rVnZ2Vk9CQUdJblNkbWI2ZXVKczF6LVVyZGx0MlNEWjJ6WmlkZDU3Yk5nM0hJb05CZk4yS3JkS0RYVmc5ZjlFcmhhQjhRZHdUUW9tWTMtTG1wYUk1QzIxY3JyRnFtUU9sYXp4cGliY0loeUd0TWs3Y3g4X2F3bDE4Y2wydHZzUWR3dUdQZC1ScFN5Q1hvM1lEUXFBcTg1VGZNWG5QZ0xjWHc5QmxBY2NQUTFZbkRlbDNpUzdjTldHenBLbzRFX3VyNkNiSTluT1I0NWxfRkw5V1JtcUlGTEE1XzRhemNkWXlkS1VOc29lMm9mLTdzZEZVZldVSk1HMUc1NnBINFFVc0VqYzA?oc=5</link>
-      <description>Publié le : Fri, 24 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwJBVV95cUxOY0FyV0JqNGdSOE1rVnZ2Vk9CQUdJblNkbWI2ZXVKczF6LVVyZGx0MlNEWjJ6WmlkZDU3Yk5nM0hJb05CZk4yS3JkS0RYVmc5ZjlFcmhhQjhRZHdUUW9tWTMtTG1wYUk1QzIxY3JyRnFtUU9sYXp4cGliY0loeUd0TWs3Y3g4X2F3bDE4Y2wydHZzUWR3dUdQZC1ScFN5Q1hvM1lEUXFBcTg1VGZNWG5QZ0xjWHc5QmxBY2NQUTFZbkRlbDNpUzdjTldHenBLbzRFX3VyNkNiSTluT1I0NWxfRkw5V1JtcUlGTEE1XzRhemNkWXlkS1VOc29lMm9mLTdzZEZVZldVSk1HMUc1NnBINFFVc0VqYzA?oc=5</guid>
-      <pubDate>Fri, 24 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Championnats de France Elite : Alexis Miellet, Louey Ouerrat et Agathe Guillemot finisseurs hors pair à Albi - stadion.com</title>
-      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1pjY3BjM3pmRlFBOG5qQUNmRi1JVUpTSGRQRjdOTGNlT0JFNXNzeE5zUklyRk94dDFwSjctZWVSN1Jzd2RhVElHZ2FXclIxaWgzN2dfWWwzNlZzTVh6bjF2a2tlSmY0bjZrTTZlX3MtME9QdEtnN0tlQ21hSjFJNGNYMlVRclB2ektGUW1Qc1RpRHV5RVNPeDgyZzUyTzQ3OWQyajRTbWo1VEhvd1JUWDdiTHZvZVlFYW1wOWRMLXF3M3dBaURsVGhB?oc=5</link>
-      <description>Publié le : Sat, 25 Jul 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1pjY3BjM3pmRlFBOG5qQUNmRi1JVUpTSGRQRjdOTGNlT0JFNXNzeE5zUklyRk94dDFwSjctZWVSN1Jzd2RhVElHZ2FXclIxaWgzN2dfWWwzNlZzTVh6bjF2a2tlSmY0bjZrTTZlX3MtME9QdEtnN0tlQ21hSjFJNGNYMlVRclB2ektGUW1Qc1RpRHV5RVNPeDgyZzUyTzQ3OWQyajRTbWo1VEhvd1JUWDdiTHZvZVlFYW1wOWRMLXF3M3dBaURsVGhB?oc=5</guid>
-      <pubDate>Sat, 25 Jul 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Athlétisme : Tous les records de France sur piste, route, marathon, concours et épreuves combinées | Liste complète - Olympics</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9kaS1iRjZSOXZIZU4yR3NFeVlPTUU4Q2R4LTF6YUFERWZzWm9qOHhBbnp6WTl0S3RtZ2sxOVNfWTRtMFBFM2tGSVg0STNWcWNoYUFCYzhMcktSWnZSU1lsLVA5VzhfNk84M2ZwaU9sYjhpWjhDOGNidTgzNkNhV0wwUElkRU82SzlUQ1gxSkxITXpxanJfUXRidHJNU081Y0lUVnhTSWR6dEZmbkk0V0pTX2o0NjQ?oc=5</link>
-      <description>Publié le : Thu, 13 Aug 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9kaS1iRjZSOXZIZU4yR3NFeVlPTUU4Q2R4LTF6YUFERWZzWm9qOHhBbnp6WTl0S3RtZ2sxOVNfWTRtMFBFM2tGSVg0STNWcWNoYUFCYzhMcktSWnZSU1lsLVA5VzhfNk84M2ZwaU9sYjhpWjhDOGNidTgzNkNhV0wwUElkRU82SzlUQ1gxSkxITXpxanJfUXRidHJNU081Y0lUVnhTSWR6dEZmbkk0V0pTX2o0NjQ?oc=5</guid>
-      <pubDate>Thu, 13 Aug 2026 07:00:00 +0000</pubDate>
+      <title>[EN] Combined World Championships: Hubert Kos, Sam Short Lead Two Events Apiece - Swimming World</title>
+      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlpHS3ctWWIwcWpEQ1lUZnVma3UtTF9HdnlpN3l1NHNxU3pWVnplOHU5REs3Tnp2dE02SEdLMDNtaGNuU1JONUVEcW5ZWTlic3p1ZjlIbWJhSWRlMnJhQ2ZwN1pTMlhqU0ZyN1dReDVGV1cwRS11eXJYZDlVYkhnMnJteGJGSEdzUi1Eby1WdnBJaTJ4dHl6SzRtQmhTTGlXaUx6RE9jOW5BZ21zMS0zVlZaN2k5STA?oc=5</link>
+      <description>Publié le : Thu, 20 Aug 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlpHS3ctWWIwcWpEQ1lUZnVma3UtTF9HdnlpN3l1NHNxU3pWVnplOHU5REs3Tnp2dE02SEdLMDNtaGNuU1JONUVEcW5ZWTlic3p1ZjlIbWJhSWRlMnJhQ2ZwN1pTMlhqU0ZyN1dReDVGV1cwRS11eXJYZDlVYkhnMnJteGJGSEdzUi1Eby1WdnBJaTJ4dHl6SzRtQmhTTGlXaUx6RE9jOW5BZ21zMS0zVlZaN2k5STA?oc=5</guid>
+      <pubDate>Thu, 20 Aug 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[EN] England Athletics Age Group Combined Events and Para Championships 2026: Looking to the future - England Athletics</title>
       <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmRJeXVtcl9EcVdsS2JsMkw4eWVsRXJqOE5BRG5HLUhKa1RsOGNCc1FXWTNfOGFxSmlfbXVEVXFCRzh2R1VyWG5za2NjbEJ5em5lQllGQmRzWDRFeFM2dE4xOUE2ZXU0azBGdWpnODJzanJvNzF3dnZkb29tUU45eW9MbmRWRDVYLWtzMVdCVHdmVUpzZXA1bUpkYkpPUU5IZmF1UVRQQkdtWGV6YldqN0p0c3hpRldFWmJNZ1lTQzY?oc=5</link>
       <description>Publié le : Sat, 22 Aug 2026 07:00:00 GMT - Source : Google News (EN)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmRJeXVtcl9EcVdsS2JsMkw4eWVsRXJqOE5BRG5HLUhKa1RsOGNCc1FXWTNfOGFxSmlfbXVEVXFCRzh2R1VyWG5za2NjbEJ5em5lQllGQmRzWDRFeFM2dE4xOUE2ZXU0azBGdWpnODJzanJvNzF3dnZkb29tUU45eW9MbmRWRDVYLWtzMVdCVHdmVUpzZXA1bUpkYkpPUU5IZmF1UVRQQkdtWGV6YldqN0p0c3hpRldFWmJNZ1lTQzY?oc=5</guid>
+      <pubDate>Sat, 22 Aug 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Pentathlon World Championships 2026: Can Moutaz Mohamed defend his crown in Guiyang? – Schedule and how to watch live - Olympics</title>
+      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHFPMl9HcXJrWjhXc2U0aE5FRjkyUnI2d1lYX1FaQTBoWXBvU2tmeDcxaDc3aXI0Z19rQU5wQ2I1UTB4YkZEc0dudi1ZUHpwd3kxNlhQWmdEVF9tRTRIUG9VZ1pKcmpYN1A0V25pSzJjOWZmanJYRHkxc3VsRjV6blZlUW4tNHV6YUtGcjFndEtLaGlWTzZj?oc=5</link>
+      <description>Publié le : Sat, 22 Aug 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHFPMl9HcXJrWjhXc2U0aE5FRjkyUnI2d1lYX1FaQTBoWXBvU2tmeDcxaDc3aXI0Z19rQU5wQ2I1UTB4YkZEc0dudi1ZUHpwd3kxNlhQWmdEVF9tRTRIUG9VZ1pKcmpYN1A0V25pSzJjOWZmanJYRHkxc3VsRjV6blZlUW4tNHV6YUtGcjFndEtLaGlWTzZj?oc=5</guid>
       <pubDate>Sat, 22 Aug 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
@@ -127,11 +36,25 @@
       <pubDate>Sun, 23 Aug 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Athlétisme : Tous les records du monde sur piste, route, marathon, concours et épreuves combinées - Olympics</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEFodnA0c2tOWTc3ZUpRTWJQaW93ZXhxekhvVVMtam5XZEpnNVgzS09GZ2pIOWh2WUdBZ1VTNl9VUmFtbm9kemxLb2VwNWxwNVJ1Z1AxVGpyRTJIMFo0a1dpemNvZmRBOW5taUFITFJ2U1NGb1FlRHZ5b1FKVWF4RFB5cVl2MmdROUlQVXpJN2ZhY3M4dlNrZ3FOaw?oc=5</link>
-      <description>Publié le : Thu, 27 Aug 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEFodnA0c2tOWTc3ZUpRTWJQaW93ZXhxekhvVVMtam5XZEpnNVgzS09GZ2pIOWh2WUdBZ1VTNl9VUmFtbm9kemxLb2VwNWxwNVJ1Z1AxVGpyRTJIMFo0a1dpemNvZmRBOW5taUFITFJ2U1NGb1FlRHZ5b1FKVWF4RFB5cVl2MmdROUlQVXpJN2ZhY3M4dlNrZ3FOaw?oc=5</guid>
-      <pubDate>Thu, 27 Aug 2026 07:00:00 +0000</pubDate>
+      <title>[EN] OU T&amp;F Announces Hinch as Combined Events/Pole Vault Coach - University of Oklahoma - Soonersports.com</title>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lpTUdCVkYwZG90WTh6UGlwamd2WEdPMXM0QktNcUlqOTRSSVE5dnNGSmhLX1hmTkJ0dWZxV1pLTUs3VWFSN2NSVDNlaHIxdkNaR0Z2ei1TUGVHOTd3YWpXMHV6djNRY1NoVkFBa2lpaWhlT0RkLWFrSVJhb1d0d0RXdEpJZ3AwaU5MRWdxRGdXZWRNZ1VnNlZCUEJ6OEd3aEJnOFBOOUNwRDhWUUdQV3l0dWI?oc=5</link>
+      <description>Publié le : Mon, 24 Aug 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lpTUdCVkYwZG90WTh6UGlwamd2WEdPMXM0QktNcUlqOTRSSVE5dnNGSmhLX1hmTkJ0dWZxV1pLTUs3VWFSN2NSVDNlaHIxdkNaR0Z2ei1TUGVHOTd3YWpXMHV6djNRY1NoVkFBa2lpaWhlT0RkLWFrSVJhb1d0d0RXdEpJZ3AwaU5MRWdxRGdXZWRNZ1VnNlZCUEJ6OEd3aEJnOFBOOUNwRDhWUUdQV3l0dWI?oc=5</guid>
+      <pubDate>Mon, 24 Aug 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] UIPM 2026 Pentathlon World Championships: Full schedule, all final results &amp; medals - complete list - Olympics</title>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHRZYWwyQi1hVS1wSkFWOGhLYzllTVAzb0hQanFKdk93Ul9QbnFfV0xQT01wUEhOOXZDOWRQT0c5WDRMemFNbHFQUlRzdTdnM1JUV2REZk81d2ZCLWdLOGZIRTdwZmF4LUhtbEdqRE5NbHVoVUpRSHF4ZE8yM1BxY2RsRjB2R2VDX19lTG9JcV9uTlZfaXhFemQ5emI2UmxTQXowN1FtTUJabUU3dlBIRGlpMFY1V3NSSnN2LW93?oc=5</link>
+      <description>Publié le : Sun, 30 Aug 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHRZYWwyQi1hVS1wSkFWOGhLYzllTVAzb0hQanFKdk93Ul9QbnFfV0xQT01wUEhOOXZDOWRQT0c5WDRMemFNbHFQUlRzdTdnM1JUV2REZk81d2ZCLWdLOGZIRTdwZmF4LUhtbEdqRE5NbHVoVUpRSHF4ZE8yM1BxY2RsRjB2R2VDX19lTG9JcV9uTlZfaXhFemQ5emI2UmxTQXowN1FtTUJabUU3dlBIRGlpMFY1V3NSSnN2LW93?oc=5</guid>
+      <pubDate>Sun, 30 Aug 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Jaimie Robinson - Assistant Coach - Jumps and Combined Events - Women's Track &amp; Field Coaches - University of Illinois Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1E4ZjdjY0dLVWZreHFuak1jRzZsR2Uwdjk3X0JKckd4S3ZFRW01R0JlY21qWjh6dE0ybi0wVnctOG1WRlZzSU9ZdEc1ZkVfTDBENEU2bGJXQThtNXF4blptdXFESzhnb0hMc09WSFo2NEJCS081VmdPejV2NHVlNHI2N2dJcHEyN2pKR0lhM2gyUXJYQm40?oc=5</link>
+      <description>Publié le : Mon, 31 Aug 2026 20:50:47 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1E4ZjdjY0dLVWZreHFuak1jRzZsR2Uwdjk3X0JKckd4S3ZFRW01R0JlY21qWjh6dE0ybi0wVnctOG1WRlZzSU9ZdEc1ZkVfTDBENEU2bGJXQThtNXF4blptdXFESzhnb0hMc09WSFo2NEJCS081VmdPejV2NHVlNHI2N2dJcHEyN2pKR0lhM2gyUXJYQm40?oc=5</guid>
+      <pubDate>Mon, 31 Aug 2026 20:50:47 +0000</pubDate>
     </item>
     <item>
       <title>[ES] Campeonato de Cantabria Sub12 y Sub10 de Pruebas Combinadas / Campeonato de Cantabria Absoluto y Máster de Martillo Pesado / XXX Liga Escolar de Menores - Concursos aplazados de Martillo Sub16 (2026-10-03) - Federación Cántabra de Atletismo</title>
@@ -139,20 +62,6 @@
       <description>Publié le : Tue, 08 Sep 2026 07:00:00 GMT - Source : Google News (ES)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Pd1lfSGNleWxUUTFURHNHenNweWt5NmdSRTFtQm5zQ3RWQnNucExWdXQ0UWJiR0pYZkFqZHBsQWlvRWVDeDdlaml1c3lHUDFZeTZF?oc=5</guid>
       <pubDate>Tue, 08 Sep 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Les étoiles ont rendez-vous avec l’exploit - France Télévisions</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWZ1eUVTZVF5RTFUbVdWZmEzWjhLZnVjU2dlQ0VWX1QtT2RCTHBJODc1aVFkeXhuQXN5czdYWHI4S1VfY2c0NlY3OVNqQmJsYmJQOHZLLUlQWUVIN0RNRExZWjdWZ3hWcHFvYi1DOFIxYXhkelJZS2VoRUh5bldmRUUzOWxmb084NkFSem1lWUFYLUU4RW8zOGpJbzVBQzRLcjZXSTJYUEhacVdCLWc?oc=5</link>
-      <description>Publié le : Thu, 10 Sep 2026 16:33:51 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWZ1eUVTZVF5RTFUbVdWZmEzWjhLZnVjU2dlQ0VWX1QtT2RCTHBJODc1aVFkeXhuQXN5czdYWHI4S1VfY2c0NlY3OVNqQmJsYmJQOHZLLUlQWUVIN0RNRExZWjdWZ3hWcHFvYi1DOFIxYXhkelJZS2VoRUh5bldmRUUzOWxmb084NkFSem1lWUFYLUU4RW8zOGpJbzVBQzRLcjZXSTJYUEhacVdCLWc?oc=5</guid>
-      <pubDate>Thu, 10 Sep 2026 16:33:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>[FR] Décastar : pourquoi Talence compte dans l’histoire du décathlon - laclepublique.fr</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxPV21BUmVZTlpQLWh6cmphSjAxTkRmQVBVMlBIT3g1cDlNcXFIMnR3a3JTSkU0bFJsaWNJdE4tUDFXUjJsalU4dFNPd01BZmdCM2t0dHdTMTlLSlRWdGlhTVFDZ1FoN0U0LTNOTS1FdzhkSW85R3czQWlyc0FuUkJSTXdnaVRxYU1TbVE?oc=5</link>
-      <description>Publié le : Sun, 13 Sep 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiigFBVV95cUxPV21BUmVZTlpQLWh6cmphSjAxTkRmQVBVMlBIT3g1cDlNcXFIMnR3a3JTSkU0bFJsaWNJdE4tUDFXUjJsalU4dFNPd01BZmdCM2t0dHdTMTlLSlRWdGlhTVFDZ1FoN0U0LTNOTS1FdzhkSW85R3czQWlyc0FuUkJSTXdnaVRxYU1TbVE?oc=5</guid>
-      <pubDate>Sun, 13 Sep 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[ES] Pruebas combinadas de sangre y genética estiman el momento de aparición de síntomas de Alzheimer - Lab Medica en Español</title>
@@ -169,18 +78,18 @@
       <pubDate>Fri, 18 Sep 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Figeac. Christophe Fournial sacré vice-champion de France de pentathlon sur piste - ladepeche.fr</title>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHlBVEh5TldfMHlyZEZYU2M4ZjR3T2h4M0ZjSmJvUmZVQlFpaTcyeC1lY3NXNmRQOXNzd2xhZ2lLTkxxcFdJYzBKSzRaZHpzNHBQT1lvTnRWR2VycTI1dWNSQndJdHl2NHlxQVphZUxxWHRVQVJYZWtKb3dKQTVndmxmR0UtdVpNeFFsYWdWNGdxWF91Q0ZtTENLODdwX0JuLWt5UmFTeTlENk9TeDNlckF0Y21UcE9VTzYwLTFqbw?oc=5</link>
-      <description>Publié le : Sat, 26 Sep 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHlBVEh5TldfMHlyZEZYU2M4ZjR3T2h4M0ZjSmJvUmZVQlFpaTcyeC1lY3NXNmRQOXNzd2xhZ2lLTkxxcFdJYzBKSzRaZHpzNHBQT1lvTnRWR2VycTI1dWNSQndJdHl2NHlxQVphZUxxWHRVQVJYZWtKb3dKQTVndmxmR0UtdVpNeFFsYWdWNGdxWF91Q0ZtTENLODdwX0JuLWt5UmFTeTlENk9TeDNlckF0Y21UcE9VTzYwLTFqbw?oc=5</guid>
-      <pubDate>Sat, 26 Sep 2026 07:00:00 +0000</pubDate>
+      <title>[EN] Alexa Brabec “aiming for” World Championship medal - International Ski and Snowboard Federation (FIS)</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXFGZjBoZXVtOVRETDhzOXQxRXg2X0JScVo1UmRRcHpMSmZKSkNNdDIzM2l5SHhIVWRscHVhM0o0VEIxMVpwc0hnN2p6QWdzMGtYWWhIVzdYZ1Z3akk3bU5sdlVBV3NqNzVkVEhaZkdETnVRMFhNZmx1djRJa0VDQ2pLMllCbDJRdUdVUkI4a3pfWGtHdzk2NDhWeUhocHRqaVRB?oc=5</link>
+      <description>Publié le : Tue, 22 Sep 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXFGZjBoZXVtOVRETDhzOXQxRXg2X0JScVo1UmRRcHpMSmZKSkNNdDIzM2l5SHhIVWRscHVhM0o0VEIxMVpwc0hnN2p6QWdzMGtYWWhIVzdYZ1Z3akk3bU5sdlVBV3NqNzVkVEhaZkdETnVRMFhNZmx1djRJa0VDQ2pLMllCbDJRdUdVUkI4a3pfWGtHdzk2NDhWeUhocHRqaVRB?oc=5</guid>
+      <pubDate>Tue, 22 Sep 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Saint-Georges-de-Didonne : à 83 ans, Jean-Claude Chaumont décroche un nouveau titre de champion de France Masters - Sud Ouest</title>
-      <link>https://news.google.com/rss/articles/CBMimgJBVV95cUxQUE1YNFVjZTJOZkdTZ24ydGIyYi1ocmcyaW16MHVRaEhCVmtZSzVRamtFTk1TUFl6QjRsM3JqZDJzMnBYMkZLa0NZT0NERGlndXJ4aU14OUNRV19BbnhBQV9LMzFiOTI3am92WDBRN2dKT2s1blU3bFptR3E2S2VnMC1EVC0wNTBKNVJfal82TE95RUZEV3VqbUxoOXRqVFBkempVRFNfSzVXT29YTFV5aHlYU0RPVUhJQlBRSjFtWUlIQl9FdnRyU01fUWpEY2FSdE0wZkthSWpVVXdjaEh1NVV4TUlwMjNzOEtsaWphZTdKUTBRQnlsZmUtNTVUWExUWVVXWHREb01YNVQxVnhhQzdoMDRHaE5WakE?oc=5</link>
-      <description>Publié le : Mon, 28 Sep 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimgJBVV95cUxQUE1YNFVjZTJOZkdTZ24ydGIyYi1ocmcyaW16MHVRaEhCVmtZSzVRamtFTk1TUFl6QjRsM3JqZDJzMnBYMkZLa0NZT0NERGlndXJ4aU14OUNRV19BbnhBQV9LMzFiOTI3am92WDBRN2dKT2s1blU3bFptR3E2S2VnMC1EVC0wNTBKNVJfal82TE95RUZEV3VqbUxoOXRqVFBkempVRFNfSzVXT29YTFV5aHlYU0RPVUhJQlBRSjFtWUlIQl9FdnRyU01fUWpEY2FSdE0wZkthSWpVVXdjaEh1NVV4TUlwMjNzOEtsaWphZTdKUTBRQnlsZmUtNTVUWExUWVVXWHREb01YNVQxVnhhQzdoMDRHaE5WakE?oc=5</guid>
-      <pubDate>Mon, 28 Sep 2026 07:00:00 +0000</pubDate>
+      <title>[EN] Which seven events are included in the women’s heptathlon that Jackie Joyner-Kersee competed in? - Britannica</title>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0dfTmdiVHNzWUhXd19udVVqckI1dHNGQ2tkN1huWUs5eXFoQVIxYXZPQWppOUZpVXJkdm9jT3FaUW5XNldaWDJJN0g3S1BfWURWWUdIazdpa1Awb2prcEYtMTVMOVZXbE5QUzF4RjdkLTBwcjJrbXU1aFFWVkZWY3BENmtRY3VRX1QyQm1NSVVBWmtTN2tLd2dlbFB2NmJpSVF3R3JvcktZT1kxcUwwSzJZY2VNUzRFLXBFeEdDWEpYTGdHUW0wbUc2VQ?oc=5</link>
+      <description>Publié le : Thu, 24 Sep 2026 06:03:03 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0dfTmdiVHNzWUhXd19udVVqckI1dHNGQ2tkN1huWUs5eXFoQVIxYXZPQWppOUZpVXJkdm9jT3FaUW5XNldaWDJJN0g3S1BfWURWWUdIazdpa1Awb2prcEYtMTVMOVZXbE5QUzF4RjdkLTBwcjJrbXU1aFFWVkZWY3BENmtRY3VRX1QyQm1NSVVBWmtTN2tLd2dlbFB2NmJpSVF3R3JvcktZT1kxcUwwSzJZY2VNUzRFLXBFeEdDWEpYTGdHUW0wbUc2VQ?oc=5</guid>
+      <pubDate>Thu, 24 Sep 2026 06:03:03 +0000</pubDate>
     </item>
     <item>
       <title>[EN] Ehammer and Kälin complete historic Swiss double in World Athletics Combined Events Tour - worldathletics.org</title>
@@ -190,11 +99,32 @@
       <pubDate>Wed, 30 Sep 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Athlétisme | Le RCAS veut faire de Schaerbeek la référence des épreuves combinées : « C’est fini le temps où on éclairait avec les voitures » - Sudinfo</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNcnBBUURWWjU2bUlYWmNPSlZrV3hJU0hldnczRTdid1JxWFEyTjdjeXh4TFVfYzRaZlNVaElPOG1UTEdWWXlRRkZCejVMM3ZZcUczZ01tX1dWYzZqbkd4dHB6Qi1jUXh4bVhEQmlVUGpXVHE0Zmpaak03N0R5d3EyWDVQVkZwWDJneTdleWdNNURsdGtWOHNEQ2V1LW1sUlVoeHFRQjNjVEtkcW04dzlIZXluX2x1OTd6ZG0wT1pfUDBkckdsUXBBM2FGSQ?oc=5</link>
-      <description>Publié le : Wed, 30 Sep 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiywFBVV95cUxNcnBBUURWWjU2bUlYWmNPSlZrV3hJU0hldnczRTdid1JxWFEyTjdjeXh4TFVfYzRaZlNVaElPOG1UTEdWWXlRRkZCejVMM3ZZcUczZ01tX1dWYzZqbkd4dHB6Qi1jUXh4bVhEQmlVUGpXVHE0Zmpaak03N0R5d3EyWDVQVkZwWDJneTdleWdNNURsdGtWOHNEQ2V1LW1sUlVoeHFRQjNjVEtkcW04dzlIZXluX2x1OTd6ZG0wT1pfUDBkckdsUXBBM2FGSQ?oc=5</guid>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 +0000</pubDate>
+      <title>[EN] Ehammer and Kälin make history with Swiss double in Combined Events Tour - Sportzhub</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBfN3M5QmVrVldNbXQxczBlWXZVYXJrdVZpN0R3eG0tam96MEh3UUZzT3NDUE83TmtLd0dvYlBjZGg1bldBNlhTVmxlNmZZcFNoUmhaY0huUDU0T2lGLVNERElkaVVISWg1QzNTUHpDY1dBNkx4cHVnajlOUS1iX1RJdHFjaFlsXzFEMnNEcTRLMkJTYnJKcUk5bWZsTTlIX0ctTXpXejVlSGZXM2ZMYw?oc=5</link>
+      <description>Publié le : Thu, 01 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBfN3M5QmVrVldNbXQxczBlWXZVYXJrdVZpN0R3eG0tam96MEh3UUZzT3NDUE83TmtLd0dvYlBjZGg1bldBNlhTVmxlNmZZcFNoUmhaY0huUDU0T2lGLVNERElkaVVISWg1QzNTUHpDY1dBNkx4cHVnajlOUS1iX1RJdHFjaFlsXzFEMnNEcTRLMkJTYnJKcUk5bWZsTTlIX0ctTXpXejVlSGZXM2ZMYw?oc=5</guid>
+      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] "Achieving equal prize money across all combined WTA 1000 tournaments is a major milestone for tennis," WTA chair Valerie Camillo said. - Sky Sports</title>
+      <link>https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdWVfUUdTSjZ3ZEV3bzUzYWEtU2ROU1c5bS1aQW1RemxlRmM0Z3dzWF9XVER4N1FUenRzWkZDYUJmWGlQR1JwUHgtU3VFSk5rQUlpZ1l4Qkpubkh0cmY0UnlBUWlxdEdFWTNJX2M2NlF2ZWd2STh0Rmc1UlJldUtUNHhmSHJZY0pmeVlCOXd1RmUzZ3dhWkJOeDJSaEQzTTNfem8yaG1UaVI2emhYSkRONTBXUjE5bDh1dEE3UlhRbkhKaHdodEhTdnRxaHdPMkNCYjhGc3Q1QlZZaWJiSXV2cmpNOTdGNWJUVlVVZDVWMEdyOEI1clV0Z0hHUDM?oc=5</link>
+      <description>Publié le : Thu, 01 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdWVfUUdTSjZ3ZEV3bzUzYWEtU2ROU1c5bS1aQW1RemxlRmM0Z3dzWF9XVER4N1FUenRzWkZDYUJmWGlQR1JwUHgtU3VFSk5rQUlpZ1l4Qkpubkh0cmY0UnlBUWlxdEdFWTNJX2M2NlF2ZWd2STh0Rmc1UlJldUtUNHhmSHJZY0pmeVlCOXd1RmUzZ3dhWkJOeDJSaEQzTTNfem8yaG1UaVI2emhYSkRONTBXUjE5bDh1dEE3UlhRbkhKaHdodEhTdnRxaHdPMkNCYjhGc3Q1QlZZaWJiSXV2cmpNOTdGNWJUVlVVZDVWMEdyOEI1clV0Z0hHUDM?oc=5</guid>
+      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] WTA to offer equal prize money at all combined 1000 events - The Daily News | Texas' Oldest Newspaper</title>
+      <link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTDJvcWFTODB0dWQxUTJiZkZRZkIwRTViYjZpZ3pNX3RkLTE5X1QtQ2k1TWg1Z3Rfcm9CdUE3LWtpNVBVb0FnN2xiYy1qaEl2UW05b2dXNVI2Wm1KTVF6VExZaFNlVXNwX2Vsb2wwcE9LQW1CeHppWXhFRk5tNHpWVHUzMmRvTDU5NnR1SnBzSUxjLTBsT2NaZ1ROWXpqbDhuYlYxNGlaOGRUZTY5VWJGb1BjdEJTbS1mdWNFZi13ZzFXQ0dsUUUtZ0NkOXlyUkZGdUt1Q3V6NklucUpqX1NxaFZmQVdWcW80?oc=5</link>
+      <description>Publié le : Thu, 01 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTDJvcWFTODB0dWQxUTJiZkZRZkIwRTViYjZpZ3pNX3RkLTE5X1QtQ2k1TWg1Z3Rfcm9CdUE3LWtpNVBVb0FnN2xiYy1qaEl2UW05b2dXNVI2Wm1KTVF6VExZaFNlVXNwX2Vsb2wwcE9LQW1CeHppWXhFRk5tNHpWVHUzMmRvTDU5NnR1SnBzSUxjLTBsT2NaZ1ROWXpqbDhuYlYxNGlaOGRUZTY5VWJGb1BjdEJTbS1mdWNFZi13ZzFXQ0dsUUUtZ0NkOXlyUkZGdUt1Q3V6NklucUpqX1NxaFZmQVdWcW80?oc=5</guid>
+      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] WTA confirms 'major milestone' with equal prize money at combined events - BBC</title>
+      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUEJtSHRUMFhVUDQ0aENuWXBwTW0xVXlZRGs2LW0zU1o5YWdEcVNtMEJBcTdKc2Q1Y25ubXYwTnoxYmpKMndSZnROZExiOGRrRWhCd3g3VmZJcHRlSFM0b3F5SWttdw?oc=5</link>
+      <description>Publié le : Thu, 01 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUEJtSHRUMFhVUDQ0aENuWXBwTW0xVXlZRGs2LW0zU1o5YWdEcVNtMEJBcTdKc2Q1Y25ubXYwTnoxYmpKMndSZnROZExiOGRrRWhCd3g3VmZJcHRlSFM0b3F5SWttdw?oc=5</guid>
+      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[EN] WTA Announces Equal Pay for All Combined 1000 Events - Front Office Sports</title>
@@ -204,11 +134,39 @@
       <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Ehammer et Kälin signent un doublé suisse - Leman bleu</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxOcENpUDlacGhpYkYwN1VaLWdhbXhzTWNaMkZNc0s1N2F1V3NqSk9VT0xuTGJpM0JFUWNOdDhkV29EaURYRU16NWZGQVc4enlCRDgwaUIzUWpDWnRLbElJR1FzVjlXenhNUWlpX3lhcDBpeUZXWG9pY25QUERKQXFWQmV3dEVvTTh6b0duNEhLNl85YklPX2c?oc=5</link>
-      <description>Publié le : Thu, 01 Oct 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilgFBVV95cUxOcENpUDlacGhpYkYwN1VaLWdhbXhzTWNaMkZNc0s1N2F1V3NqSk9VT0xuTGJpM0JFUWNOdDhkV29EaURYRU16NWZGQVc4enlCRDgwaUIzUWpDWnRLbElJR1FzVjlXenhNUWlpX3lhcDBpeUZXWG9pY25QUERKQXFWQmV3dEVvTTh6b0duNEhLNl85YklPX2c?oc=5</guid>
-      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
+      <title>[EN] WTA announces equal prize money with men for combined 1000 events - The Independent</title>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGNLZW1xWXVieDc0NjV4c3hSUUtCNklfYlJWcGQwcnhveEZFYkFqQzJxQldjbXkzT2RtYmpRV3dSMU5kLVhjcW83X2hUZ25YR05fSG5CTUo1dkxtS293LVpERldSYmxINVg5V0xCRHVOVU03NDVCLTZaZDlNVkdFLTh5N2hrczBfdGMxeg?oc=5</link>
+      <description>Publié le : Fri, 02 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGNLZW1xWXVieDc0NjV4c3hSUUtCNklfYlJWcGQwcnhveEZFYkFqQzJxQldjbXkzT2RtYmpRV3dSMU5kLVhjcW83X2hUZ25YR05fSG5CTUo1dkxtS293LVpERldSYmxINVg5V0xCRHVOVU03NDVCLTZaZDlNVkdFLTh5N2hrczBfdGMxeg?oc=5</guid>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] WTA Tour secures equal prize money for combined ‘1,000’ events - Sportcal</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2pIMVR6R2ZsOXM2VnM4U1F6VVZqeXNJTDE3eHFDcnBKSlZuZUtGUHZtSlJRLXVKMEk4bkFqNFNCYVdnRUpYU3NQSzdCSFdMcjY2QklHakM2ZHR6Q3VHdjVpcEdHWXVzTEJEVXA2aGJTU1FqNWZvZ2Y2QTBmdmx2Nnpmb3VyNnAyWE9xaTRxaklYWEtt?oc=5</link>
+      <description>Publié le : Fri, 02 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2pIMVR6R2ZsOXM2VnM4U1F6VVZqeXNJTDE3eHFDcnBKSlZuZUtGUHZtSlJRLXVKMEk4bkFqNFNCYVdnRUpYU3NQSzdCSFdMcjY2QklHakM2ZHR6Q3VHdjVpcEdHWXVzTEJEVXA2aGJTU1FqNWZvZ2Y2QTBmdmx2Nnpmb3VyNnAyWE9xaTRxaklYWEtt?oc=5</guid>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] WTA announces equal prize money with men for combined 1000 events - Yahoo Sports</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnV3RGJrdlI1aXRYX0VxSUFIdGxNTHJHS0plbkpDSTJHNF9LYVloei1ZdkJJU2k4Tkpqay1JZTBqRFNvenBGRndXVV9yMmZkSGlpX2FheEhMdTQzdTRWRmVmM0lOVTR3UzJacE5MNExDSmVQSFEySDhIaDJWZFZLSllHU3hNeEk?oc=5</link>
+      <description>Publié le : Fri, 02 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnV3RGJrdlI1aXRYX0VxSUFIdGxNTHJHS0plbkpDSTJHNF9LYVloei1ZdkJJU2k4Tkpqay1JZTBqRFNvenBGRndXVV9yMmZkSGlpX2FheEhMdTQzdTRWRmVmM0lOVTR3UzJacE5MNExDSmVQSFEySDhIaDJWZFZLSllHU3hNeEk?oc=5</guid>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Women’s tennis reaffirms equal prize money pledge at WTA 1000s, reduces mandatory events for top 50 - The Athletic - The New York Times</title>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1Q4dDlLQWRLZ2M3YTN0cldUdURBTkp6ZjhnSVFEWWNmd2ZhZGpRM0hILXloNkx0ck5aS0dYZWwxbHJhNkF5dEF0MnRkVlY0ZnJKQW5XY2tjVm5lcUFDdDZzNzNJQ2hZak1pZ0Z6LS1lQVhlRnFWdWx0YXNNRkFheEtmSnF5amtxemd2ZFh3dlR4Rk9oRjNSUUtNbVJMZXQwN1pocGlOT25saGNL?oc=5</link>
+      <description>Publié le : Sun, 04 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1Q4dDlLQWRLZ2M3YTN0cldUdURBTkp6ZjhnSVFEWWNmd2ZhZGpRM0hILXloNkx0ck5aS0dYZWwxbHJhNkF5dEF0MnRkVlY0ZnJKQW5XY2tjVm5lcUFDdDZzNzNJQ2hZak1pZ0Z6LS1lQVhlRnFWdWx0YXNNRkFheEtmSnF5amtxemd2ZFh3dlR4Rk9oRjNSUUtNbVJMZXQwN1pocGlOT25saGNL?oc=5</guid>
+      <pubDate>Sun, 04 Oct 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Nanooks Win Four Events, Place Second at the Bulldog Pentathlon - University of Alaska Fairbanks Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV19YMlh4ZjY2MDhENUZXZzdrWE5jdUpGVzRHc3NzWEUzQXlldVc3aHdVc1JXRk9ROExoNlNlalgySkctU2pwdUJOVE92THZ1b21zRDY1eTV4TFVtLTFHVnB2YVp2UHdjWFZQYnBMSVlBdExEVF80VGRRYWgtZHUwRDJsclg4bWU0OXZ2SE1iTW8wYzRkVE5TX09VTXhGOXhIbEJuTVBTOTY2UGdGSUYteVZRNlluaUxzRGI3UkhfX3R2VW8?oc=5</link>
+      <description>Publié le : Sat, 10 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV19YMlh4ZjY2MDhENUZXZzdrWE5jdUpGVzRHc3NzWEUzQXlldVc3aHdVc1JXRk9ROExoNlNlalgySkctU2pwdUJOVE92THZ1b21zRDY1eTV4TFVtLTFHVnB2YVp2UHdjWFZQYnBMSVlBdExEVF80VGRRYWgtZHUwRDJsclg4bWU0OXZ2SE1iTW8wYzRkVE5TX09VTXhGOXhIbEJuTVBTOTY2UGdGSUYteVZRNlluaUxzRGI3UkhfX3R2VW8?oc=5</guid>
+      <pubDate>Sat, 10 Oct 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[EN] Day one heptathlon report | Sulek-Schubert in pole position after four events - European Athletics</title>
@@ -218,11 +176,46 @@
       <pubDate>Mon, 12 Oct 2026 19:53:38 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Athlétisme. Janzé, Rennes, Redon… L’Ille-et-Vilaine va accueillir plusieurs championnats de France en 2027 - Ouest-France</title>
-      <link>https://news.google.com/rss/articles/CBMikAJBVV95cUxOX3hOTlotME94VnF5aXg5dlNITnA5bkhhNkxnejkzdW1IZWFsY01aYnB2WGxxX0hYQjN2U0pwMmNHMUNndzBONUtpNXhTYk1ndDlucDhmcmVNZUhoUlZ1T3BpX3BpTXcxdlN1MEhLTzY4VEQ2N1dMd0ZSc08xMFFKNkZuVENkU05BdnBnZVZBUE80WmNTT0N4ZEFVbHg0M3ZqbVpwYmg0UE9hS3NnRzc2NGQzRG9UaUNOVHFKUWN0ZjkzRGVzQU5XV1lVd082d1psaE13aG01OG1WZ1JJdGpOM3NTcGJndm9mVkxlcEd4enpRWDFzeGpHQzVIRUx6RmYwQXkxd3dTTkpMRHVSa3hlag?oc=5</link>
-      <description>Publié le : Fri, 06 Nov 2026 08:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAJBVV95cUxOX3hOTlotME94VnF5aXg5dlNITnA5bkhhNkxnejkzdW1IZWFsY01aYnB2WGxxX0hYQjN2U0pwMmNHMUNndzBONUtpNXhTYk1ndDlucDhmcmVNZUhoUlZ1T3BpX3BpTXcxdlN1MEhLTzY4VEQ2N1dMd0ZSc08xMFFKNkZuVENkU05BdnBnZVZBUE80WmNTT0N4ZEFVbHg0M3ZqbVpwYmg0UE9hS3NnRzc2NGQzRG9UaUNOVHFKUWN0ZjkzRGVzQU5XV1lVd082d1psaE13aG01OG1WZ1JJdGpOM3NTcGJndm9mVkxlcEd4enpRWDFzeGpHQzVIRUx6RmYwQXkxd3dTTkpMRHVSa3hlag?oc=5</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+      <title>[EN] Vicente scores world pentathlon lead of 4728 points on her combined events comeback in Aubière - European Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3dKaks0YkFqMjgtaHlYa3RheUVveFFSMEt3NzdRUkwtZVNERXdpMk5PNWlQQmljcnk0ekVxN0JKNzVkempwY2VSVTRibm1TQWNkM0tVd1k2b2w1QWpXSURIRk9jSGd6WTB2dEZrMHZwOEZlYlhhQzgzaGp6TmkxWUItSExvd3FHYXNVZW1TZm54anFSemMxa3pzQ0M5Zi1rVXJqVHNpU0xJQ0JlcXloNXdMVWFFel9OYVZ0aGhwUl9NMXpl?oc=5</link>
+      <description>Publié le : Mon, 12 Oct 2026 20:14:05 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3dKaks0YkFqMjgtaHlYa3RheUVveFFSMEt3NzdRUkwtZVNERXdpMk5PNWlQQmljcnk0ekVxN0JKNzVkempwY2VSVTRibm1TQWNkM0tVd1k2b2w1QWpXSURIRk9jSGd6WTB2dEZrMHZwOEZlYlhhQzgzaGp6TmkxWUItSExvd3FHYXNVZW1TZm54anFSemMxa3pzQ0M5Zi1rVXJqVHNpU0xJQ0JlcXloNXdMVWFFel9OYVZ0aGhwUl9NMXpl?oc=5</guid>
+      <pubDate>Mon, 12 Oct 2026 20:14:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Skotheim wins $30,000 World Combined Events Tour title - European Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjE2dHJMYWxxTG9CQ0JZcHhQbVd2enhiRUFrUFNQdWZvT0kyNFpEai1pTndVU0Y4U3pTMnJLcDZ2c0VQcVVSMWRXd1h4YVg1SEM3cmdET0FmenZuNUg3cnctSHc0YW95ME9heWhWRHV3dktBUkxLbDZQaVhTZ2treldaVkt2N2NHQVpjUTRkeVlQQzdhLUdrRUw3QUg?oc=5</link>
+      <description>Publié le : Tue, 13 Oct 2026 00:16:06 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjE2dHJMYWxxTG9CQ0JZcHhQbVd2enhiRUFrUFNQdWZvT0kyNFpEai1pTndVU0Y4U3pTMnJLcDZ2c0VQcVVSMWRXd1h4YVg1SEM3cmdET0FmenZuNUg3cnctSHc0YW95ME9heWhWRHV3dktBUkxLbDZQaVhTZ2treldaVkt2N2NHQVpjUTRkeVlQQzdhLUdrRUw3QUg?oc=5</guid>
+      <pubDate>Tue, 13 Oct 2026 00:16:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Vanninen leads hard fought pentathlon after three events - European Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEg3U3NEZGJWSFVJdVVEbUlRYlNXdEtvdFo0MWVsMmpud2EtV3lRalhFbnhMcXVNT21OQnJHT2U4RkNWYlZMU2lSMUgyMnFDdmlWMUpmeEZtVUVfWklubGlDMDBIMVFOS1h5bERjNUU3aHUyc18wb2MwYjYxTEV5cGozV1J0NENaSXBmUi1kS1BqSUdOQ19nbkQ4SFNqOHh6?oc=5</link>
+      <description>Publié le : Tue, 13 Oct 2026 07:16:28 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEg3U3NEZGJWSFVJdVVEbUlRYlNXdEtvdFo0MWVsMmpud2EtV3lRalhFbnhMcXVNT21OQnJHT2U4RkNWYlZMU2lSMUgyMnFDdmlWMUpmeEZtVUVfWklubGlDMDBIMVFOS1h5bERjNUU3aHUyc18wb2MwYjYxTEV5cGozV1J0NENaSXBmUi1kS1BqSUdOQ19nbkQ4SFNqOHh6?oc=5</guid>
+      <pubDate>Tue, 13 Oct 2026 07:16:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] World decathlon champion Neugebauer set for combined events return in Germany - European Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0EwWVBMNEQwN1l5NDEyZ0s3NmdPaHpOajZ1bW01RWszajlvVG1YU3BvUmVsZmlrckkwNjc1TmRPQkhNZ2tpX1RYRTg5Ykh2TWNVUUlXZUcxY1Z1ejVNSmY4X1dVZkgtMXNaOENYendtT0UzcUVoVTFpTzUwX0pySW95Z2VtSnNRb2o4WEY5eExJOVNUeXNqdzgwTEtTTHNvWDBvazdaWQ?oc=5</link>
+      <description>Publié le : Tue, 13 Oct 2026 17:07:28 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0EwWVBMNEQwN1l5NDEyZ0s3NmdPaHpOajZ1bW01RWszajlvVG1YU3BvUmVsZmlrckkwNjc1TmRPQkhNZ2tpX1RYRTg5Ykh2TWNVUUlXZUcxY1Z1ejVNSmY4X1dVZkgtMXNaOENYendtT0UzcUVoVTFpTzUwX0pySW95Z2VtSnNRb2o4WEY5eExJOVNUeXNqdzgwTEtTTHNvWDBvazdaWQ?oc=5</guid>
+      <pubDate>Tue, 13 Oct 2026 17:07:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] 123.ie All-Ireland Schools Combined Events - Athletics Ireland</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2huUGdnSzVISnctSHZubzl6aGtNakI3SmZqWnYwN2ZZYjN2SU1CVlRhX1VOdzBjeG8ya3ZEMkFueHhoeHBzU3R2NzAxSjFKQ2U1a3hUN2tXY29Td003RzYtRDNyNEJ2SlNSeVNUR3dnYldFYWlOeUh0U2xheVlJUW1vYw?oc=5</link>
+      <description>Publié le : Fri, 16 Oct 2026 10:36:30 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2huUGdnSzVISnctSHZubzl6aGtNakI3SmZqWnYwN2ZZYjN2SU1CVlRhX1VOdzBjeG8ya3ZEMkFueHhoeHBzU3R2NzAxSjFKQ2U1a3hUN2tXY29Td003RzYtRDNyNEJ2SlNSeVNUR3dnYldFYWlOeUh0U2xheVlJUW1vYw?oc=5</guid>
+      <pubDate>Fri, 16 Oct 2026 10:36:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Combined Community Services Announces November Events - InkFreeNews.com</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZKOFlFNGpKNXVwTDZZaEtlT2ZKUVVUVkF5WXZMZWxGbUhoU181akttNE5VeUcwOHhXcVM4RWpRVDJzRzNGNG5ta3JyQW5DWGxBeXlfcTB4YktBZ1E0Q3Z6YmtKYkFscUFFWHFmbTN2MHNjeC16S19JdWdyNGtrR1cwdEJPa2hieDJXMFVuZDJrM3ZwSUI4Qw?oc=5</link>
+      <description>Publié le : Wed, 28 Oct 2026 07:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZKOFlFNGpKNXVwTDZZaEtlT2ZKUVVUVkF5WXZMZWxGbUhoU181akttNE5VeUcwOHhXcVM4RWpRVDJzRzNGNG5ta3JyQW5DWGxBeXlfcTB4YktBZ1E0Q3Z6YmtKYkFscUFFWHFmbTN2MHNjeC16S19JdWdyNGtrR1cwdEJPa2hieDJXMFVuZDJrM3ZwSUI4Qw?oc=5</guid>
+      <pubDate>Wed, 28 Oct 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[ES] LAS PRUEBAS COMBINADAS, PROTAGONISTAS EN RÍO ESGUEVA - Federación de Atletismo de Castilla y León</title>
@@ -248,9 +241,16 @@
     <item>
       <title>[FR] Nyons. Athlétisme : treize Nyonsais sur les podiums des épreuves combinées - Le Dauphiné Libéré</title>
       <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXV0dEdxbUlfcWJZTHItS01mUUN2ZC1YWVdFamZMdkF2SjY0U1cwcmh1MDc5emZwczlzejVzMWVYbVhtakRaT0ZOdUZiR0RxUUFrcldzVmFYVGEzeFU2TUhNWkNzZ01FczYzQklOb0s0TWRScVAtcU5BS0lBc2NaOVRDLWFxZjJ3ejJFX0tSVExuc0pldjc1MVBXSkgtRm13cXRCRHNkVFV1TWZWamc?oc=5</link>
-      <description>Publié le : Mon, 16 Nov 2026 18:37:00 GMT - Source : Google News (FR)</description>
+      <description>Publié le : Mon, 16 Nov 2026 08:00:00 GMT - Source : Google News (FR)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXV0dEdxbUlfcWJZTHItS01mUUN2ZC1YWVdFamZMdkF2SjY0U1cwcmh1MDc5emZwczlzejVzMWVYbVhtakRaT0ZOdUZiR0RxUUFrcldzVmFYVGEzeFU2TUhNWkNzZ01FczYzQklOb0s0TWRScVAtcU5BS0lBc2NaOVRDLWFxZjJ3ejJFX0tSVExuc0pldjc1MVBXSkgtRm13cXRCRHNkVFV1TWZWamc?oc=5</guid>
-      <pubDate>Mon, 16 Nov 2026 18:37:00 +0000</pubDate>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] Nordic Combined 2026/27: Hagen, Lamparter and Oftebro Chase World Cup Glory - International Ski and Snowboard Federation (FIS)</title>
+      <link>https://news.google.com/rss/articles/CBMikgJBVV95cUxNNHl6Q2VFaEJpS3gxNnBkazYyTDBsUWpNeHRvVFBVZE5CX29fZ29tN2w1bUNsVE9oSnVNaXNYY21maWRNekdTRkl4X19TUjczOTQ0aWNZLXRILU12dTFtTnBLcUhJN3pwNVh1Qkt5T3pYNTNZbEs5S1c3NEx5YnJTbHZUaTE1d2N0N2xiYlpxbjN2N3Z6SW9iMjlWMmNXYXV6LW5GdHp1OGJuWmNXWUFFdDlfemNzOXZtUnFvYVExblVOaHhRZmZPTG11cUxTNWJKTFNtX0RqSVlFM3FCRVR6MEp6Z0VYSUlKWkxiUzFTTHBOaGNZZ015QUpRMTkwVnM3aFVVUGRKTUloQkY0WnREZGF3?oc=5</link>
+      <description>Publié le : Thu, 19 Nov 2026 08:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMikgJBVV95cUxNNHl6Q2VFaEJpS3gxNnBkazYyTDBsUWpNeHRvVFBVZE5CX29fZ29tN2w1bUNsVE9oSnVNaXNYY21maWRNekdTRkl4X19TUjczOTQ0aWNZLXRILU12dTFtTnBLcUhJN3pwNVh1Qkt5T3pYNTNZbEs5S1c3NEx5YnJTbHZUaTE1d2N0N2xiYlpxbjN2N3Z6SW9iMjlWMmNXYXV6LW5GdHp1OGJuWmNXWUFFdDlfemNzOXZtUnFvYVExblVOaHhRZmZPTG11cUxTNWJKTFNtX0RqSVlFM3FCRVR6MEp6Z0VYSUlKWkxiUzFTTHBOaGNZZ015QUpRMTkwVnM3aFVVUGRKTUloQkY0WnREZGF3?oc=5</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[EN] Nordic Combined 2026/27: Lamparter and Oftebro renew rivalry in Ruka opener - International Ski and Snowboard Federation (FIS)</title>
@@ -260,11 +260,11 @@
       <pubDate>Wed, 25 Nov 2026 08:59:38 +0000</pubDate>
     </item>
     <item>
-      <title>[EN] Uzbekistan targets $6.5bn in combined trade with Oman, Jordan and Türkiye - Daryo</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWxvek1iZDZicTNzZ0NOWnB0RmljLTVkdEFWZ1NiczMwTTUtNFBxS1ZvaUZOYkFxUmNfYlA1ekdtN2k3MGdJWE9QQUxvMU9lbmZOR3g4LVVzV20xUU1UMkdMbDczN0hvZG1BV0pjamFSZ2F1bjk5TTRYbF9HZUpXQmJTY0pzU0VBLTJJZzZoNTJuYzMyNEJ2ak81bEdTTGhibHpoYm1B?oc=5</link>
-      <description>Publié le : Thu, 26 Nov 2026 06:00:43 GMT - Source : Google News (EN)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWxvek1iZDZicTNzZ0NOWnB0RmljLTVkdEFWZ1NiczMwTTUtNFBxS1ZvaUZOYkFxUmNfYlA1ekdtN2k3MGdJWE9QQUxvMU9lbmZOR3g4LVVzV20xUU1UMkdMbDczN0hvZG1BV0pjamFSZ2F1bjk5TTRYbF9HZUpXQmJTY0pzU0VBLTJJZzZoNTJuYzMyNEJ2ak81bEdTTGhibHpoYm1B?oc=5</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:43 +0000</pubDate>
+      <title>[EN] ACT makes history with first combined crown as NSW and Victoria celebrate TBA50 team titles - Tenpin Bowling Australia</title>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxONTBtUDl3X1pHVG5iaEhjeUZneTlCMThEUUEteXFNbEhyTWJUN3lmeVdjYUZYc0hHNE5sdk12cGZfWjlBYTZvUndHZkd5ZHhqLVNwU3BQQl9uOVdYREdGTS1pLVRDc2VEYlhqenB0OVh0TzE3d1cta3RLVWp6TEF4RVRkdnBLNXk0S3AxSE9TZE5OTENSOUttbjB0QVpTangyWmNYRUM2WGwtMTFUMUxKMm9YbTc?oc=5</link>
+      <description>Publié le : Fri, 27 Nov 2026 08:54:57 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMitAFBVV95cUxONTBtUDl3X1pHVG5iaEhjeUZneTlCMThEUUEteXFNbEhyTWJUN3lmeVdjYUZYc0hHNE5sdk12cGZfWjlBYTZvUndHZkd5ZHhqLVNwU3BQQl9uOVdYREdGTS1pLVRDc2VEYlhqenB0OVh0TzE3d1cta3RLVWp6TEF4RVRkdnBLNXk0S3AxSE9TZE5OTENSOUttbjB0QVpTangyWmNYRUM2WGwtMTFUMUxKMm9YbTc?oc=5</guid>
+      <pubDate>Fri, 27 Nov 2026 08:54:57 +0000</pubDate>
     </item>
     <item>
       <title>[ES] Se reactiva la temporada de las pruebas combinadas en el dique El Jumeal - Diario Inforama - Catamarca</title>
@@ -274,18 +274,18 @@
       <pubDate>Fri, 27 Nov 2026 21:15:45 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Issa Diedhiou soigne son arrivée chez les cadets aux championnats des Côtes-d’Armor d’épreuves combinées - Le Télégramme</title>
-      <link>https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM3VnSGlmUjVEYkF1NTNRaVF0VjQ2N1JhU0hJRTBnN25FWmt6NzQzWnBFVlBUdW40U2loSGZ2T1RMLTZWekNtU2h4aEVNVlpHc3ZTLXRsM2tsSG9tNUU4ekl4LWVhODFHV0pObS11a2VQajJnTUwzVVlCNXN5RWplczYyaFZ6UGRQQWR5RTJ0X1p5c1VzVFRJTzZ2dmdEbTB5LWMyMVg4NTZwYmQ5bmI2aV9hWUxzRjg4V29UbkQyZlVKZy1NMThYNnE0Q0ZPMEtfY0tOMjRVMmNiMk9OVTY5TnVUbXB3VlpOcjVMYjloSnNuZw?oc=5</link>
-      <description>Publié le : Sat, 28 Nov 2026 18:46:43 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM3VnSGlmUjVEYkF1NTNRaVF0VjQ2N1JhU0hJRTBnN25FWmt6NzQzWnBFVlBUdW40U2loSGZ2T1RMLTZWekNtU2h4aEVNVlpHc3ZTLXRsM2tsSG9tNUU4ekl4LWVhODFHV0pObS11a2VQajJnTUwzVVlCNXN5RWplczYyaFZ6UGRQQWR5RTJ0X1p5c1VzVFRJTzZ2dmdEbTB5LWMyMVg4NTZwYmQ5bmI2aV9hWUxzRjg4V29UbkQyZlVKZy1NMThYNnE0Q0ZPMEtfY0tOMjRVMmNiMk9OVTY5TnVUbXB3VlpOcjVMYjloSnNuZw?oc=5</guid>
-      <pubDate>Sat, 28 Nov 2026 18:46:43 +0000</pubDate>
-    </item>
-    <item>
       <title>[FR] Athlétisme. Championnats du Finistère d’épreuves combinées : les athlètes de Saint-Pol-de-Léon brillent à Guilers - Ouest-France</title>
       <link>https://news.google.com/rss/articles/CBMimwJBVV95cUxQY3pqVk1kdFd0dkpjWDN0T0ZrOGRPdmY0X05fUGRUWExxX1MxUUtrSFpjaE9nM21faFdZbUZaSVNzdzg0NzJZc09xODhnbUNUOHV5NGFVYVNTMS1DejB3UUVNcEJ4b2dyWFB3Y1VRQi0yWG44bEZuU1RDeHJuRmpLeUg0RmlScDROXzhlOGxlNkphMVFIdF9IZjZyN0xQVWYzajNKSjlPemljZmJBa29wMEZqYmxGYVFfQ212a0lWS0RMTjU1RXN5RGo0LXBTd1VHSW1LMHExS0VrZGZUUFFaWHM4cmlzcHhKVlNBN3AtelV0a0h2RW5zdGo1bGVXQ3IyWUE0OUNybVV2TXpQRF9wbktOVXV0MmR0OXhJ?oc=5</link>
       <description>Publié le : Sun, 29 Nov 2026 15:57:32 GMT - Source : Google News (FR)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMimwJBVV95cUxQY3pqVk1kdFd0dkpjWDN0T0ZrOGRPdmY0X05fUGRUWExxX1MxUUtrSFpjaE9nM21faFdZbUZaSVNzdzg0NzJZc09xODhnbUNUOHV5NGFVYVNTMS1DejB3UUVNcEJ4b2dyWFB3Y1VRQi0yWG44bEZuU1RDeHJuRmpLeUg0RmlScDROXzhlOGxlNkphMVFIdF9IZjZyN0xQVWYzajNKSjlPemljZmJBa29wMEZqYmxGYVFfQ212a0lWS0RMTjU1RXN5RGo0LXBTd1VHSW1LMHExS0VrZGZUUFFaWHM4cmlzcHhKVlNBN3AtelV0a0h2RW5zdGo1bGVXQ3IyWUE0OUNybVV2TXpQRF9wbktOVXV0MmR0OXhJ?oc=5</guid>
       <pubDate>Sun, 29 Nov 2026 15:57:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] St Luke’s Hospice seeks support for December fundraising events in Cape Town - Bolander Lifestyle</title>
+      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFFfVDFhTDF1THpSMDBiNkJ0Mzdvekt4Zzk4SWNKVEhzZUdRR1dzYnA1MVQwUVRhWUQ3Nlh1aDBzcnQyOXI4eDB6NjE1WlFIaS1PazlrOGh3blpfdDNJUXJJWDlxeEFjRUtTZi1zNmI3V0FzRzBlWTk2NHJrSTVCeTdGQkpZel8zTjljbi1fVmVEblo3SVkwdGJSUEVJQjU4M0RMckNXdHFJY0dVZE9RcHVkTklWNUF1MDZiTk53SVMwd1U?oc=5</link>
+      <description>Publié le : Mon, 30 Nov 2026 07:58:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFFfVDFhTDF1THpSMDBiNkJ0Mzdvekt4Zzk4SWNKVEhzZUdRR1dzYnA1MVQwUVRhWUQ3Nlh1aDBzcnQyOXI4eDB6NjE1WlFIaS1PazlrOGh3blpfdDNJUXJJWDlxeEFjRUtTZi1zNmI3V0FzRzBlWTk2NHJrSTVCeTdGQkpZel8zTjljbi1fVmVEblo3SVkwdGJSUEVJQjU4M0RMckNXdHFJY0dVZE9RcHVkTklWNUF1MDZiTk53SVMwd1U?oc=5</guid>
+      <pubDate>Mon, 30 Nov 2026 07:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
