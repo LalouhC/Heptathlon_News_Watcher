@@ -6,21 +6,7 @@
     <description>Flux international automatisé (FR/EN/ES) pour Heptaleo.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 05:13:13 +0000</lastBuildDate>
-    <item>
-      <title>[FR] Deux athlètes suisses écrivent l'histoire - 20 Minuten</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNRDFxdTU1bmxjOENTOGRFUWM4dHIwYkVibjY5bkJNWTVnZXlnOFYtbEVpRGNNa3ZDZU1vaEk0WlV0RjNiS1ZzcFZNY2tTQ1FzcWJ2OFZWb1F2bWd1WmpTampHYklGdzR0dkJxRng4ZnVGRFowUG1INnVURVpFZy05QS1ONHdKV2FubUlvSnFLTjVUVFJMQUc0?oc=5</link>
-      <description>Publié le : Thu, 01 Oct 2026 07:00:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwFBVV95cUxNRDFxdTU1bmxjOENTOGRFUWM4dHIwYkVibjY5bkJNWTVnZXlnOFYtbEVpRGNNa3ZDZU1vaEk0WlV0RjNiS1ZzcFZNY2tTQ1FzcWJ2OFZWb1F2bWd1WmpTampHYklGdzR0dkJxRng4ZnVGRFowUG1INnVURVpFZy05QS1ONHdKV2FubUlvSnFLTjVUVFJMQUc0?oc=5</guid>
-      <pubDate>Thu, 01 Oct 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[EN] WTA to offer equal prize money at all combined 1000 events - Field Level Media</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVU2dGhJSTZHRjJpaldMMVFLMFB0NGVaYXdiaEl6T28tRlJsQ2NEVE5udXlGVUxoNEhfMDRlUERBYWpPX3FpN3dYcm5RZkhOdWVjaFpWT2VNaWZuSTFJcDhGbWFjX0ZSRDlNZUYxVGphVS01eW5KMGQtXzNxS2dVUkV4OFZKOVdJeXB3c2RabEt6bm5hUlN3?oc=5</link>
-      <description>Publié le : Fri, 02 Oct 2026 00:09:49 GMT - Source : Google News (EN)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVU2dGhJSTZHRjJpaldMMVFLMFB0NGVaYXdiaEl6T28tRlJsQ2NEVE5udXlGVUxoNEhfMDRlUERBYWpPX3FpN3dYcm5RZkhOdWVjaFpWT2VNaWZuSTFJcDhGbWFjX0ZSRDlNZUYxVGphVS01eW5KMGQtXzNxS2dVUkV4OFZKOVdJeXB3c2RabEt6bm5hUlN3?oc=5</guid>
-      <pubDate>Fri, 02 Oct 2026 00:09:49 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 21:39:08 +0000</lastBuildDate>
     <item>
       <title>[EN] WTA announces equal prize money with men for combined 1000 events - The Independent</title>
       <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGNLZW1xWXVieDc0NjV4c3hSUUtCNklfYlJWcGQwcnhveEZFYkFqQzJxQldjbXkzT2RtYmpRV3dSMU5kLVhjcW83X2hUZ25YR05fSG5CTUo1dkxtS293LVpERldSYmxINVg5V0xCRHVOVU03NDVCLTZaZDlNVkdFLTh5N2hrczBfdGMxeg?oc=5</link>
@@ -197,6 +183,13 @@
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[ES] Se reactiva la temporada de las pruebas combinadas en el dique El Jumeal - Diario Inforama - Catamarca</title>
+      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcEFycU50N1JBLXVUMk9KbkVUNG1MRlR6b3JwZEdaRGNNdjZYVER2akdMLXlPWkd2R2VoOGdxa3ZGLVdfME1XSHhuTGcxTW41TVRaY0EtSXBoY0NiOVJERmE4Sk13ZWFWRkN6WW5jVE4yOGJwVF93N3lFNnBCRC0yc2toUXprdm5PRHJzLUVOSmljNjZNRExDd2NUenVjUnk3MkUzaWZ6aWZoanNOZTB3blJuVF94VkJK?oc=5</link>
+      <description>Publié le : Fri, 27 Nov 2026 21:15:45 GMT - Source : Google News (ES)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcEFycU50N1JBLXVUMk9KbkVUNG1MRlR6b3JwZEdaRGNNdjZYVER2akdMLXlPWkd2R2VoOGdxa3ZGLVdfME1XSHhuTGcxTW41TVRaY0EtSXBoY0NiOVJERmE4Sk13ZWFWRkN6WW5jVE4yOGJwVF93N3lFNnBCRC0yc2toUXprdm5PRHJzLUVOSmljNjZNRExDd2NUenVjUnk3MkUzaWZ6aWZoanNOZTB3blJuVF94VkJK?oc=5</guid>
+      <pubDate>Fri, 27 Nov 2026 21:15:45 +0000</pubDate>
+    </item>
+    <item>
       <title>[FR] Issa Diedhiou soigne son arrivée chez les cadets aux championnats des Côtes-d’Armor d’épreuves combinées - Le Télégramme</title>
       <link>https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM3VnSGlmUjVEYkF1NTNRaVF0VjQ2N1JhU0hJRTBnN25FWmt6NzQzWnBFVlBUdW40U2loSGZ2T1RMLTZWekNtU2h4aEVNVlpHc3ZTLXRsM2tsSG9tNUU4ekl4LWVhODFHV0pObS11a2VQajJnTUwzVVlCNXN5RWplczYyaFZ6UGRQQWR5RTJ0X1p5c1VzVFRJTzZ2dmdEbTB5LWMyMVg4NTZwYmQ5bmI2aV9hWUxzRjg4V29UbkQyZlVKZy1NMThYNnE0Q0ZPMEtfY0tOMjRVMmNiMk9OVTY5TnVUbXB3VlpOcjVMYjloSnNuZw?oc=5</link>
       <description>Publié le : Sat, 28 Nov 2026 08:00:00 GMT - Source : Google News (FR)</description>
@@ -211,10 +204,10 @@
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[FR] Finistère-Nord - Athlétisme. Championnats du Finistère d’épreuves combinées : les athlètes de Saint-Pol-de-Léon brillent à Guilers - maville.com</title>
-      <link>https://news.google.com/rss/articles/CBMihgJBVV95cUxNRkszU0U1aE5yNTZVNEZtejBNTU9HQ3A1LXR4UlZxTlRtU1Bqdmo2UlBYM3hZd3JJWGgxV1J1bDVXYXdfd3NldWhqUWQ4OHBoSUZ3NXozakhhQUgzTW1GcjdrRmEzSHdyaWFDQkxOUENON0dpbVRqRUNDaDlmNWI3LUlQTmQtVG0wc3IxOXBQZ2U2NEF1R1FfRnpScmtUQTJhNWJSdnNOWHRJNEZCNzJ6a2EwNnZuMzJWaXczMkZfUWtIU2kzclBFWXdpdldZdFVxMjlvSVZMRXR6QndUOTc0WUdNRHhzMVJQYmVwMmxWVVpSY09qX0FSVUpSREZ3cXk2WExOYnNn?oc=5</link>
+      <title>[FR] Athlétisme. Championnats du Finistère d’épreuves combinées : les athlètes de Saint-Pol-de-Léon brillent à Guilers - maville.com</title>
+      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT09SYlllLXE1VXU0Qk5oUkxzMEkzQzJwc2luYTBwaVFycEtsc1JKZjNBSHA5dWtycHNXWkliOFhGbHBpbmRpZkt2OGNRdXJGWnBsSkhwZXJyYks3MnVQQW1La2FyUlBNWmVBcVZ2VEFraE5zdE51d2d4RDBGd09Vb1g2RVVTc0JoSW1mSkNBLXFEbTY0TVAxUnp2SE9RMGVPMmJNQ3dzUzMxS0VWYVBoQXE5ZjlYR0tibmlQYy1sREdkUFFScGl0TzdhZHJhcXd1ZVprYmdJMGNqUmViRmYzYmVBQ1JoTzdTTmlTOUhNcmJKWThBYjBBS0s2SHQyNlE?oc=5</link>
       <description>Publié le : Sun, 29 Nov 2026 16:57:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMihgJBVV95cUxNRkszU0U1aE5yNTZVNEZtejBNTU9HQ3A1LXR4UlZxTlRtU1Bqdmo2UlBYM3hZd3JJWGgxV1J1bDVXYXdfd3NldWhqUWQ4OHBoSUZ3NXozakhhQUgzTW1GcjdrRmEzSHdyaWFDQkxOUENON0dpbVRqRUNDaDlmNWI3LUlQTmQtVG0wc3IxOXBQZ2U2NEF1R1FfRnpScmtUQTJhNWJSdnNOWHRJNEZCNzJ6a2EwNnZuMzJWaXczMkZfUWtIU2kzclBFWXdpdldZdFVxMjlvSVZMRXR6QndUOTc0WUdNRHhzMVJQYmVwMmxWVVpSY09qX0FSVUpSREZ3cXk2WExOYnNn?oc=5</guid>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT09SYlllLXE1VXU0Qk5oUkxzMEkzQzJwc2luYTBwaVFycEtsc1JKZjNBSHA5dWtycHNXWkliOFhGbHBpbmRpZkt2OGNRdXJGWnBsSkhwZXJyYks3MnVQQW1La2FyUlBNWmVBcVZ2VEFraE5zdE51d2d4RDBGd09Vb1g2RVVTc0JoSW1mSkNBLXFEbTY0TVAxUnp2SE9RMGVPMmJNQ3dzUzMxS0VWYVBoQXE5ZjlYR0tibmlQYy1sREdkUFFScGl0TzdhZHJhcXd1ZVprYmdJMGNqUmViRmYzYmVBQ1JoTzdTTmlTOUhNcmJKWThBYjBBS0s2SHQyNlE?oc=5</guid>
       <pubDate>Sun, 29 Nov 2026 16:57:00 +0000</pubDate>
     </item>
     <item>
@@ -286,6 +279,13 @@
       <description>Publié le : Fri, 11 Dec 2026 15:04:42 GMT - Source : Google News (EN)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWllEMUtDV3JKa2VhV3hVRUJqS0hrRHVLWFVDNTVaQlRkTVA4dzljczVYQkFzVWgtVTBvWkxBUmY5Zm1nY1dBZlRnejk4WjFsTjJrVGVxTGxySVFBbXB4dEtGVGJwRUkzWlFlTmJrX3MwaTZnYVJ1X3h5U2NpVUM5VkVxeWRVUjQyTk1CbjBCenkzSkdQcUhHUDRIQmkyT2dFb2tDdUtNSFVCMGl6dV9sMDN0dGI1ZmNX?oc=5</guid>
       <pubDate>Fri, 11 Dec 2026 15:04:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] In or out: Olympic chiefs to rule on Brisbane events - Sport Nation</title>
+      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnA2MzN3cUlFdGk1LU1BVng1VlNlTEJ0UklGNWwwVXYxbG8xbERCTkVpdzN1LXpCWlh0aTZHam4yV1ZVS1VNWUN0Y1k3QWQzY2R5c19qYWd6TTh6c3ZmdlhhSU5sdUlabDk5UmJhU2w3ODBJVVNrd0syZ0lRa0pnQWJXQlVTSldhT1E?oc=5</link>
+      <description>Publié le : Sat, 12 Dec 2026 02:26:49 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnA2MzN3cUlFdGk1LU1BVng1VlNlTEJ0UklGNWwwVXYxbG8xbERCTkVpdzN1LXpCWlh0aTZHam4yV1ZVS1VNWUN0Y1k3QWQzY2R5c19qYWd6TTh6c3ZmdlhhSU5sdUlabDk5UmJhU2w3ODBJVVNrd0syZ0lRa0pnQWJXQlVTSldhT1E?oc=5</guid>
+      <pubDate>Sat, 12 Dec 2026 02:26:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
