@@ -6,7 +6,21 @@
     <description>Flux international automatisé (FR/EN/ES) pour Heptaleo.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 22:30:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:47:03 +0000</lastBuildDate>
+    <item>
+      <title>[EN] Qualification system published for LA28 Olympic Games - World Athletics</title>
+      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxORW5nWDV6TmRvZkRxWWJxb3lBWGhfWUc0a1hJT3JGOGN6YjQzNWFMUDB4SXE2M0hZRDl3bXVBQTlDcG55bGNubWNMNFB0QjhfVk9yT3NyYWx3LWVTNWxRSGFQSWs4ZVI4cGhwcmpUbmZETmJNY3BHdjk5N2xRWWJZanMzZFo?oc=5</link>
+      <description>Publié le : Tue, 10 Nov 2026 08:00:00 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMihAFBVV95cUxORW5nWDV6TmRvZkRxWWJxb3lBWGhfWUc0a1hJT3JGOGN6YjQzNWFMUDB4SXE2M0hZRDl3bXVBQTlDcG55bGNubWNMNFB0QjhfVk9yT3NyYWx3LWVTNWxRSGFQSWs4ZVI4cGhwcmpUbmZETmJNY3BHdjk5N2xRWWJZanMzZFo?oc=5</guid>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[FR] [Interview]. L'heptathlète cauchoise Léonie Cambours : "Je garde les JO de Los Angeles dans un coin de la tête" - lecourriercauchois.fr</title>
+      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOW1mTjFvTW14bk5FeEdzWVBqYXRoOHpnSDJjNlMxRnlSRzFsbVVUTWo4NG1JVzlmT1JWcmdoYjZiRENwalE3c0pWVXBiWnlBOWJtTEVySVQ2UXdRZWcxVjRwREQzcW5SRXNzajhjaW85MHlZdjJtNUhGMWdlSHhocTVwcjZBX2lGU1RDSWVLNURBWUUtbEU5RE5uRUVFY18zcmRhV2xzR1J0cmRCcG5TWjRNS0xndHNJRUd1WVd2X08tTDlVNHBxU05DTlBQSEk1MWs0MEJDTmJoS3lUcXFuRGRscm9paFVjMElR?oc=5</link>
+      <description>Publié le : Tue, 10 Nov 2026 08:00:00 GMT - Source : Google News (FR)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOW1mTjFvTW14bk5FeEdzWVBqYXRoOHpnSDJjNlMxRnlSRzFsbVVUTWo4NG1JVzlmT1JWcmdoYjZiRENwalE3c0pWVXBiWnlBOWJtTEVySVQ2UXdRZWcxVjRwREQzcW5SRXNzajhjaW85MHlZdjJtNUhGMWdlSHhocTVwcjZBX2lGU1RDSWVLNURBWUUtbEU5RE5uRUVFY18zcmRhV2xzR1J0cmRCcG5TWjRNS0xndHNJRUd1WVd2X08tTDlVNHBxU05DTlBQSEk1MWs0MEJDTmJoS3lUcXFuRGRscm9paFVjMElR?oc=5</guid>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[EN] Germany's combined 2024-25 THG overcompliance reaches 10.32 million mtCO2e - S&amp;P Global</title>
       <link>https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRlNYazNKa3VFRXFFbXQtMmJMaFdXbWszZkpwWG9YcmxnQ18xN250ekJpRTcwMnlueUFmQ1E1akJhUkhfdGpKYVhqc28xSWozX1BBOVotXzFkT2dCVExRaWNxdEs3dHdFdkpZRkZlbWxfVnFZc3U1STk3dE80TkR3MU5mUXpVMGdGUk02Mnp2UHd0T2R6ZjR2VjhTby1DbElNNzZoZTFoZnFpWlhfTl82QnVpR1ZkQjlTanRHWDRwSEFHNjJTd2dyRms1a0ZxOEswLUJBeGVTTzRzUjRISGFXVzlTNUd3U1hETnhNeGxIUQ?oc=5</link>
@@ -90,13 +104,6 @@
       <description>Publié le : Mon, 30 Nov 2026 08:00:00 GMT - Source : Google News (FR)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWFZUjhXbHZteFFRTlUwV3ZnMVJQdG9ua3REajJhRWt4ZFI2bmhsMVozcWpabnhRdVlmeHlsMmNNZDFnRUJ4b2Q3UlljMlBNcUlXVDdqNmRSX0xkc1E2d3hxME9QWnVuS29OZ0dpZEJmaEFFX09SR1JzYmQ2Wi1oUWxtSjdkRkViVE9PVUFIc2h5WTRUNFYzeGtGLXVUY1VuLWZGRkJneGZmYzR0Z3dnbnl1WkFCQ0VCWG5PSVBzU28yZ010?oc=5</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[EN] Nevada set to host Silver State Invitational and Combined Events - University of Nevada Athletics</title>
-      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxObGZ6Nk16Z3NtYlk4U1c1Y19vaWplUWRZMFV5Uk5QcUZMTDZpY1lubk9jT0w1ckQxdkNMcDkwMVBkWnBsTnFwc1R6VVY2LUtXd1Izd3pqbVhMdkZzbHZIMC1tTlFDQUZOSkhRdW9tSFBHUkVrXzVDamRWajFFQkQ4OWFxLWpSSmdxZG5odjlFLWpXcDlWOHhCLTliWm9DUFo3TzdWQzd2WEI1M3U0QkJHSFo3MnNiTi02ajFqMzQxY1BhUEZHeXRRcW1hRFE1dmNnbHNMZ1QwMjU2V1lZRW9kc2VLVQ?oc=5</link>
-      <description>Publié le : Wed, 02 Dec 2026 08:00:00 GMT - Source : Google News (EN)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi4wFBVV95cUxObGZ6Nk16Z3NtYlk4U1c1Y19vaWplUWRZMFV5Uk5QcUZMTDZpY1lubk9jT0w1ckQxdkNMcDkwMVBkWnBsTnFwc1R6VVY2LUtXd1Izd3pqbVhMdkZzbHZIMC1tTlFDQUZOSkhRdW9tSFBHUkVrXzVDamRWajFFQkQ4OWFxLWpSSmdxZG5odjlFLWpXcDlWOHhCLTliWm9DUFo3TzdWQzd2WEI1M3U0QkJHSFo3MnNiTi02ajFqMzQxY1BhUEZHeXRRcW1hRFE1dmNnbHNMZ1QwMjU2V1lZRW9kc2VLVQ?oc=5</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[EN] Nevada set to host Silver State Invitational and Combined Events - University of Nevada Athletics</title>
@@ -205,9 +212,9 @@
     </item>
     <item>
       <title>[FR] Athlétisme. Thomas Lambert brille aux championnats départementaux d’épreuves combinées d’Ille-et-Vilaine - maville.com</title>
-      <link>https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeWptV245V2x3Q2VNdnZ1M0FWLVc2R0lKRzd4cHdrTi15eXVlampjOHR3blpmd2VlUEtiNkx6OUMtVWI2SGgwczFYcm5DUlRWRnlNTGFQR3BWekVidkdwd1FnWEFmQXBMVEswUXhlR3NxYTZpUUUtblFURDljYVVpei1kQ0ZqS2JGUHNXS3BNQUtpay10QzJiN1VaOUdHd1UwcS1kVTh4V1A0OHAzRWdXUzBldnFkTTdRcnNBSXlKb2VzZWV1RU9tTlV2ak1laGpEVF9BcXdNNHMzRElLMVJXQVdVUlQxeHNSSEhPOERpTE1lSkp0S2c?oc=5</link>
+      <link>https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdXgwTlAwcThpbGx1NmNORll1R1VwTGVJeF9adW1Od0R4emZKT1BZaXZHXzdxeF9jbmlsbVRqMXN1TXk2aDFJMU9WRWhGeHVyUGdOYV9LOGs4OGd4d0Rwd0JpcHhYNEYweUVaZnF0ZW9Demg1TlgzMldUVWt1a05IX0JwQWNjQVlZalBPZVNad0VXZHg5aTE3V0tqb19LcGlPV0h0UW53N0lieDdPUkpBS0NZd2pVb0lLSGhNY2hhMEVTVlA0NDNNdUc4TFRZOXFlcFpDRzhZdDBHb25HWktzZks2TzRyaVN4b2FSLUdwTS1HaFNr?oc=5</link>
       <description>Publié le : Sun, 13 Dec 2026 19:15:00 GMT - Source : Google News (FR)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeWptV245V2x3Q2VNdnZ1M0FWLVc2R0lKRzd4cHdrTi15eXVlampjOHR3blpmd2VlUEtiNkx6OUMtVWI2SGgwczFYcm5DUlRWRnlNTGFQR3BWekVidkdwd1FnWEFmQXBMVEswUXhlR3NxYTZpUUUtblFURDljYVVpei1kQ0ZqS2JGUHNXS3BNQUtpay10QzJiN1VaOUdHd1UwcS1kVTh4V1A0OHAzRWdXUzBldnFkTTdRcnNBSXlKb2VzZWV1RU9tTlV2ak1laGpEVF9BcXdNNHMzRElLMVJXQVdVUlQxeHNSSEhPOERpTE1lSkp0S2c?oc=5</guid>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdXgwTlAwcThpbGx1NmNORll1R1VwTGVJeF9adW1Od0R4emZKT1BZaXZHXzdxeF9jbmlsbVRqMXN1TXk2aDFJMU9WRWhGeHVyUGdOYV9LOGs4OGd4d0Rwd0JpcHhYNEYweUVaZnF0ZW9Demg1TlgzMldUVWt1a05IX0JwQWNjQVlZalBPZVNad0VXZHg5aTE3V0tqb19LcGlPV0h0UW53N0lieDdPUkpBS0NZd2pVb0lLSGhNY2hhMEVTVlA0NDNNdUc4TFRZOXFlcFpDRzhZdDBHb25HWktzZks2TzRyaVN4b2FSLUdwTS1HaFNr?oc=5</guid>
       <pubDate>Sun, 13 Dec 2026 19:15:00 +0000</pubDate>
     </item>
     <item>
@@ -223,13 +230,6 @@
       <description>Publié le : Wed, 16 Dec 2026 08:00:00 GMT - Source : Google News (FR)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkZuc0xEUWYzdDFrQWxMRzZpMjVZWkhmTkRSZWJBa3FCWi14Z3NFaWwyTGE4Z2hYdGVtcXJkVmZsZTlnOVZ3TWVMX0I1ZlkyeFI3Q2ZCWW1Ia0lhS0drcW90di04VHVxUzFCMUJYZUJvalFjNlllSUo3UVpfUGhYdG90cDVtVWtCbkhCOXE0RVpqSmxpU2dB?oc=5</guid>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[EN] The XXIX Olympic Games | World Athletics Combined Events Tour - World Athletics</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPOXZNZ0VnRFpzN3IxenZ0WjZVQTVjbklabFIwV1pENV9FQ2JhbnVIMzQ4WjdMTHVidURNbEhmcXRRcmowblBpME5SRFJVNmxJc181clB5ZFptNkFFSURIWUdiTl9qWGlJdnpOMEpGQUNTcVR3OTlPOFZtcmdaUWoxQjNyTzkxcVc5bUlaeDBBNzg4UkJmOXVvckJ3QTlmUUVLaVJ6Mjl1QzRLZ1NhbFh2YWZjUjRiNFVwc01jUQ?oc=5</link>
-      <description>Publié le : Thu, 17 Dec 2026 00:09:40 GMT - Source : Google News (EN)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivAFBVV95cUxPOXZNZ0VnRFpzN3IxenZ0WjZVQTVjbklabFIwV1pENV9FQ2JhbnVIMzQ4WjdMTHVidURNbEhmcXRRcmowblBpME5SRFJVNmxJc181clB5ZFptNkFFSURIWUdiTl9qWGlJdnpOMEpGQUNTcVR3OTlPOFZtcmdaUWoxQjNyTzkxcVc5bUlaeDBBNzg4UkJmOXVvckJ3QTlmUUVLaVJ6Mjl1QzRLZ1NhbFh2YWZjUjRiNFVwc01jUQ?oc=5</guid>
-      <pubDate>Thu, 17 Dec 2026 00:09:40 +0000</pubDate>
     </item>
     <item>
       <title>[FR] « L’athlétisme, c’est une thérapie » : l'itinéraire de Karine Labeca - lanouvellerepublique.fr</title>
