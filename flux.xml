@@ -6,7 +6,7 @@
     <description>Flux international automatisé (FR/EN/ES) pour Heptaleo.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 14:34:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:16:58 +0000</lastBuildDate>
     <item>
       <title>[ES] Pinamar tuvo seis atletas en la primera Copa Nacional de pruebas combinadas y se trajo tres medallas - https://elpionero.com.ar/</title>
       <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejNMakFqLXZZdWREenI2QUV3b2hYOV9sNkpkUmVIbjFHTXh4dGV1TWxPUDNqV01DR3pTbUlEbTRWX3ZtbnJlSlRfRW5oWG1TSVVWdDd1MC1UN0Y0bW1aNkxqaEZhRUFYS3gyT1FCUy1tajVRMTNDV0o2NWE4bFg2X3BTXzBIdVdHY2xERnM2bmticWJzeEk0UFpzd2RINVVka0RNb2FrNENvRmM?oc=5</link>
@@ -106,7 +106,7 @@
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[EN] Duah and Maltaric shine to conclude the Silver State Invitational and Combined Events - University of Nevada Athletics - University of Nevada Athletics</title>
+      <title>[EN] Duah and Maltaric shine to conclude the Silver State Invitational and Combined Events - University of Nevada Athletics</title>
       <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0FGNXMxUGhWMEtQMjNxVm03cFZvV0p2UG1pVHVyN0x0aGNIVUpWTkdOektEM25WWkJvVjBHUkMwYWpLS2R0OTRBWDhDYUtCOEpVZlNGZkF2YzA4RGl1MklJVGh1MmVkQmMyS2xfaVROSGlVNHA1eWhqdjQxQlI5cHRMVWo4NlU3ZlJiRFFPOG4yckxBVTJDOTVTcVAyLUdHRU5CaXpDZlNzWUVpU3QtX2dZRQ?oc=5</link>
       <description>Publié le : Sat, 05 Dec 2026 08:00:00 GMT - Source : Google News (EN)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0FGNXMxUGhWMEtQMjNxVm03cFZvV0p2UG1pVHVyN0x0aGNIVUpWTkdOektEM25WWkJvVjBHUkMwYWpLS2R0OTRBWDhDYUtCOEpVZlNGZkF2YzA4RGl1MklJVGh1MmVkQmMyS2xfaVROSGlVNHA1eWhqdjQxQlI5cHRMVWo4NlU3ZlJiRFFPOG4yckxBVTJDOTVTcVAyLUdHRU5CaXpDZlNzWUVpU3QtX2dZRQ?oc=5</guid>
@@ -211,18 +211,18 @@
       <pubDate>Mon, 14 Dec 2026 09:29:16 +0000</pubDate>
     </item>
     <item>
-      <title>[EN] IOC puts golf, equestrian and modern pentathlon on the bubble for 2032 Brisbane Games - EverythingGP</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGNLWVRIVmVmUlNTQ2pMR05vSVV6X3dZeXR6eUxiZUllTjRQSUg1OHN0U01oOU9qMW14bWMycHpmQUFOdUw4V0hFZVNTNmV2RzloWDVJS252cmMwQjZ1MTNkVVJYVG1kNGlRSVc0MWZyM1RxdVlqZUV4WTlZNk9fLVpNbmlxa2NBeVBpckFFZDZPaXlDem91RFRBcnV6cGI5NnlhajJRX2l0dlV1V2hRTmZRaXljQUtIenFfMXhR?oc=5</link>
-      <description>Publié le : Tue, 15 Dec 2026 08:00:00 GMT - Source : Google News (EN)</description>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGNLWVRIVmVmUlNTQ2pMR05vSVV6X3dZeXR6eUxiZUllTjRQSUg1OHN0U01oOU9qMW14bWMycHpmQUFOdUw4V0hFZVNTNmV2RzloWDVJS252cmMwQjZ1MTNkVVJYVG1kNGlRSVc0MWZyM1RxdVlqZUV4WTlZNk9fLVpNbmlxa2NBeVBpckFFZDZPaXlDem91RFRBcnV6cGI5NnlhajJRX2l0dlV1V2hRTmZRaXljQUtIenFfMXhR?oc=5</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[FR] Athlétisme. « Atteindre une sélection un jour serait fou » : Tom Morvan (L2A53) rêve de JO - Ouest-France</title>
       <link>https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDFvS1FzbUJUaE10TklMQ1JFMFJJOE1aMDNIejlHeEdhWWpLMm9wUXZUeUlpTGZDZ3JmMEtXRldwQjdtTU40YzhrM19kN0pfYkc2V19XVTJLbXJDemo3WUhMRXVXbm5pdXNLeWhwVWtKNHg1NFphdzBzWUdFNmZfeXVIUVdXblZOb0E5WUVxNjJrTFhGamtnX280bmZWOUdZMHB0cms1bkhQZW5CeElYdzRIbm1zMnlORkJKSW9SMmx3cHRCWl9jLUw2SUhuUGZmQV9CU0tBTGdPZy0wZFp2dmlTRmVndzlXUDlxWjUxZXVvWVRFYnc?oc=5</link>
       <description>Publié le : Tue, 15 Dec 2026 08:00:00 GMT - Source : Google News (FR)</description>
       <guid isPermaLink="false">https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDFvS1FzbUJUaE10TklMQ1JFMFJJOE1aMDNIejlHeEdhWWpLMm9wUXZUeUlpTGZDZ3JmMEtXRldwQjdtTU40YzhrM19kN0pfYkc2V19XVTJLbXJDemo3WUhMRXVXbm5pdXNLeWhwVWtKNHg1NFphdzBzWUdFNmZfeXVIUVdXblZOb0E5WUVxNjJrTFhGamtnX280bmZWOUdZMHB0cms1bkhQZW5CeElYdzRIbm1zMnlORkJKSW9SMmx3cHRCWl9jLUw2SUhuUGZmQV9CU0tBTGdPZy0wZFp2dmlTRmVndzlXUDlxWjUxZXVvWVRFYnc?oc=5</guid>
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[EN] IOC puts golf, equestrian and modern pentathlon on the bubble for 2032 Brisbane Games - EverythingGP</title>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGNLWVRIVmVmUlNTQ2pMR05vSVV6X3dZeXR6eUxiZUllTjRQSUg1OHN0U01oOU9qMW14bWMycHpmQUFOdUw4V0hFZVNTNmV2RzloWDVJS252cmMwQjZ1MTNkVVJYVG1kNGlRSVc0MWZyM1RxdVlqZUV4WTlZNk9fLVpNbmlxa2NBeVBpckFFZDZPaXlDem91RFRBcnV6cGI5NnlhajJRX2l0dlV1V2hRTmZRaXljQUtIenFfMXhR?oc=5</link>
+      <description>Publié le : Tue, 15 Dec 2026 20:06:43 GMT - Source : Google News (EN)</description>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGNLWVRIVmVmUlNTQ2pMR05vSVV6X3dZeXR6eUxiZUllTjRQSUg1OHN0U01oOU9qMW14bWMycHpmQUFOdUw4V0hFZVNTNmV2RzloWDVJS252cmMwQjZ1MTNkVVJYVG1kNGlRSVc0MWZyM1RxdVlqZUV4WTlZNk9fLVpNbmlxa2NBeVBpckFFZDZPaXlDem91RFRBcnV6cGI5NnlhajJRX2l0dlV1V2hRTmZRaXljQUtIenFfMXhR?oc=5</guid>
+      <pubDate>Tue, 15 Dec 2026 20:06:43 +0000</pubDate>
     </item>
     <item>
       <title>[FR] Voiron. Athlétisme : l’ALV en force aux épreuves combinées - Le Dauphiné Libéré</title>
